@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hale ショップ</title>
+<style>html,body{margin:0;padding:0;background:#FFFBEB}iframe{display:block;width:100%;border:0}</style>
+</head><body>
+<iframe id="shop" title="Hale ショップ" style="height:100vh"></iframe>
+<script>
+var GAS='https://script.google.com/macros/s/AKfycbxVyBNDDLmYw_u-pKYI_VW-GwTWqmtwPamc55oiFRB3Dkt2ZbtsCun08BfU5QUMJiK2/exec';
+var uid=new URLSearchParams(location.search).get('uid')||'';
+document.getElementById('shop').src=GAS+(uid?('?uid='+encodeURIComponent(uid)):'');
+window.addEventListener('message',function(e){var d=e.data;if(!d||typeof d.haleShopH!=='number')return;var f=document.getElementById('shop');f.style.height=(d.haleShopH+8)+'px';if(d.jump)window.scrollTo(0,0)});
+</script>
+</body></html>
