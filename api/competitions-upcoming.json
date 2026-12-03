@@ -4,7 +4,7 @@
   "operator": "SOVIDA",
   "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-03T10:46:55+09:00",
+  "generated_at": "2026-12-03T12:27:21+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
   "count": 18,
   "filter": "開催終了日（なければ開催日）が 2026-12-03 以降の大会のみ",

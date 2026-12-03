@@ -4,9 +4,9 @@
   "operator": "SOVIDA",
   "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-03T10:46:55+09:00",
+  "generated_at": "2026-12-03T12:27:21+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
-  "count": 232
+  "count": 233
  },
  "competitions": [
   {
@@ -5897,6 +5897,30 @@
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/s-one-shortboard-3/",
    "updated_at": "2026-12-01 21:11"
+  },
+  {
+   "id": "D8-a427d2a6",
+   "title": "winter cup",
+   "source_type": "independent",
+   "category": null,
+   "organizer": null,
+   "prefecture": "高知県",
+   "city": "東洋町",
+   "venue_point": "生見海岸",
+   "namilog_point_id": null,
+   "event_start": "2026-11-29",
+   "event_end": "2026-11-29",
+   "entry_start": null,
+   "entry_end": "2026-11-23",
+   "entry_periods": [],
+   "entry_fee": "5,000円（kids class・entry classは無料）",
+   "classes": "ロングボード・ショートボード",
+   "entry_method": "主催者InstagramのDM",
+   "entry_url": null,
+   "confirmed": true,
+   "date_note": null,
+   "source_url": "https://www.instagram.com/substance.surfstyle/",
+   "updated_at": "2026-12-03"
   },
   {
    "id": "D8-4f930a0b09",

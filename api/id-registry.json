@@ -1,0 +1,200 @@
+{
+ "entries": [
+  {
+   "id": "D8-f4eb30a3",
+   "source_type": "JPSA",
+   "title": "OARAI PRO-AMA OPEN（S.TWO ショートボード 開幕戦）",
+   "event_start": "2026-07-02",
+   "venue_point": "磯場"
+  },
+  {
+   "id": "D8-746a550e",
+   "source_type": "JPSA",
+   "title": "大洗トライアル（マスターズトライアル）",
+   "event_start": "2026-07-02",
+   "venue_point": "磯場ポイント"
+  },
+  {
+   "id": "D8-6d9e98ab",
+   "source_type": "JPSA",
+   "title": "The 30th IBARAKI SURFING CLASSIC SAWAKAMI KAWARAGO PRO（S.ONE ショートボード 開幕戦）",
+   "event_start": "2026-07-08",
+   "venue_point": "河原子"
+  },
+  {
+   "id": "D8-4bab0116",
+   "source_type": "JPSA",
+   "title": "The 30th IBARAKI SURFING CLASSIC SAWAKAMI KAWARAGO PRO（S.ONE ロングボード 開幕戦）",
+   "event_start": "2026-07-08",
+   "venue_point": "河原子"
+  },
+  {
+   "id": "D8-bd19f4a8",
+   "source_type": "JPSA",
+   "title": "The 30th IBARAKI SURFING CLASSIC SAWAKAMI KAWARAGO PRO（MASTERS 開幕戦）",
+   "event_start": "2026-07-08",
+   "venue_point": "河原子"
+  },
+  {
+   "id": "D8-fd1038f1",
+   "source_type": "JPSA",
+   "title": "HOKOTA PRO-AMA OPEN（S.TWO ロングボード 開幕戦）",
+   "event_start": "2026-07-25",
+   "venue_point": "とっぷさんて下"
+  },
+  {
+   "id": "D8-af41adb0",
+   "source_type": "JPSA",
+   "title": "HOKKAIDO HAMA-ATSUMA PRO-AMA OPEN（S.TWO ショートボード 第2戦）",
+   "event_start": "2026-08-07",
+   "venue_point": "浜厚真海岸"
+  },
+  {
+   "id": "D8-feca36bb",
+   "source_type": "JPSA",
+   "title": "HOKKAIDO MASTERS（MASTERS 第2戦）",
+   "event_start": "2026-08-07",
+   "venue_point": "浜厚真海岸"
+  },
+  {
+   "id": "D8-147a0338",
+   "source_type": "JPSA",
+   "title": "北海道マスターズトライアル",
+   "event_start": "2026-08-07",
+   "venue_point": "浜厚真海岸"
+  },
+  {
+   "id": "D8-9d86ed36",
+   "source_type": "JPSA",
+   "title": "ALL JAPAN 茅ヶ崎ロングボードプロ（S.ONE ロングボード 第2戦）",
+   "event_start": "2026-09-04",
+   "venue_point": "茅ヶ崎パーク(ヘッドランドビーチ)"
+  },
+  {
+   "id": "D8-db8a973b",
+   "source_type": "JPSA",
+   "title": "ALL JAPAN 茅ヶ崎ロングボードプロ（S.TWO ロングボード 第2戦）",
+   "event_start": "2026-09-04",
+   "venue_point": "茅ヶ崎パーク(ヘッドランドビーチ)"
+  },
+  {
+   "id": "D8-3f1ecda0",
+   "source_type": "JPSA",
+   "title": "宝ビスケット×エヌ・ケイ・テクノ 鵠沼プロアマオープン（S.TWO ロングボード 第3戦）",
+   "event_start": "2026-09-12",
+   "venue_point": "鵠沼海水浴場"
+  },
+  {
+   "id": "D8-91bd810c",
+   "source_type": "JPSA",
+   "title": "ALL JAPAN さわかみ 仙台プロ（S.ONE ショートボード 第2戦）",
+   "event_start": "2026-10-21",
+   "venue_point": "仙台新港"
+  },
+  {
+   "id": "D8-4d744d12",
+   "source_type": "JPSA",
+   "title": "ALL JAPAN さわかみ 仙台プロ（S.TWO ショートボード 第3戦）",
+   "event_start": "2026-10-21",
+   "venue_point": "仙台新港"
+  },
+  {
+   "id": "D8-6b7b2f11",
+   "source_type": "JPSA",
+   "title": "井戸野浜プロアマオープン（S.TWO ショートボード 第4戦）",
+   "event_start": "2026-11-03",
+   "venue_point": "井戸野浜海水浴場"
+  },
+  {
+   "id": "D8-bef8ad10",
+   "source_type": "JPSA",
+   "title": "井戸野浜プロアマオープン（S.TWO ロングボード 第4戦）",
+   "event_start": "2026-11-03",
+   "venue_point": "井戸野浜海水浴場"
+  },
+  {
+   "id": "D8-9f417282",
+   "source_type": "JPSA",
+   "title": "TSURIGASAKI PRO　（釣ヶ崎プロ）（S.ONE ショートボード 第3戦）",
+   "event_start": "2026-11-27",
+   "venue_point": "釣ヶ崎海岸(志田下ポイント)"
+  },
+  {
+   "id": "D8-b5ece679",
+   "source_type": "JPSA",
+   "title": "さわかみ 木崎浜プロ（S.ONE ロングボード 第3戦）",
+   "event_start": "2027-03-05",
+   "venue_point": "木崎浜海岸"
+  },
+  {
+   "id": "D8-22b5cfcb",
+   "source_type": "JPSA",
+   "title": "木崎浜プロアマオープン（S.TWO ロングボード 第5戦）",
+   "event_start": "2027-03-05",
+   "venue_point": "木崎浜海岸"
+  },
+  {
+   "id": "D8-acbc563e",
+   "source_type": "JPSA",
+   "title": "S.LEAGUE GRAND FINALS（S.ONE ショートボード 最終戦）",
+   "event_start": "2027-04-28",
+   "venue_point": "一之宮海水浴場"
+  },
+  {
+   "id": "D8-032cb2f7",
+   "source_type": "JPSA",
+   "title": "S.LEAGUE GRAND FINALS（S.ONE ロングボード 最終戦）",
+   "event_start": "2027-04-28",
+   "venue_point": "一之宮海水浴場"
+  },
+  {
+   "id": "D8-acbed5fa",
+   "source_type": "JPSA",
+   "title": "S.ONE Shortboard #4（S.ONE ショートボード 第4戦）",
+   "event_start": null,
+   "venue_point": null
+  },
+  {
+   "id": "D8-d36a2dc8",
+   "source_type": "JPSA",
+   "title": "S.TWO ショートボード　第5戦（S.TWO ショートボード 第5戦）",
+   "event_start": null,
+   "venue_point": null
+  },
+  {
+   "id": "D8-00744796",
+   "source_type": "JPSA",
+   "title": "MASTERS 第3戦（MASTERS 第3戦）",
+   "event_start": null,
+   "venue_point": null
+  },
+  {
+   "id": "D8-81d883f5",
+   "source_type": "JPSA",
+   "title": "S.LEAGUE GRAND FINALS（MASTERS 最終戦）",
+   "event_start": null,
+   "venue_point": "一宮海岸"
+  },
+  {
+   "id": "D8-0ab3a198",
+   "source_type": "independent",
+   "title": "2026年NSA東京1区カップ",
+   "event_start": "2026-11-15",
+   "venue_point": "御宿中央海岸"
+  },
+  {
+   "id": "D8-1061ce6e",
+   "source_type": "independent",
+   "title": "2026年NSA東京3区カップ",
+   "event_start": "2026-11-08",
+   "venue_point": "いすみ海岸"
+  },
+  {
+   "id": "D8-a427d2a6",
+   "source_type": "independent",
+   "title": "winter cup",
+   "event_start": "2026-11-29",
+   "venue_point": "生見海岸"
+  }
+ ]
+}
