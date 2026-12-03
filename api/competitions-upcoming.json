@@ -2,12 +2,12 @@
  "meta": {
   "name": "サーフィンコンテストカレンダー 大会データフィード",
   "operator": "SOVIDA",
-  "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。",
+  "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。status は scheduled / cancelled / postponed。venue_point は会場名のみで、注記は venue_note に分離している。entry_url は大会ごとのURLが判明している場合のみ入る（汎用のトップページは空）。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-03T12:27:21+09:00",
+  "generated_at": "2026-12-04T07:42:08+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
   "count": 18,
-  "filter": "開催終了日（なければ開催日）が 2026-12-03 以降の大会のみ",
+  "filter": "開催終了日（なければ開催日）が 2026-12-04 以降の大会のみ",
   "full_feed_url": "https://sastoshi.github.io/api/competitions.json"
  },
  "competitions": [
@@ -20,6 +20,8 @@
    "prefecture": "千葉県",
    "city": "長生郡白子町",
    "venue_point": "中里ポイント",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2026-12-12",
    "event_end": null,
@@ -49,6 +51,8 @@
    "prefecture": "宮崎県",
    "city": "宮崎市",
    "venue_point": "木崎浜海岸",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2027-03-05",
    "event_end": "2027-03-07",
@@ -62,7 +66,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-01 21:11"
+   "updated_at": "2026-12-03 21:01"
   },
   {
    "id": "D8-22b5cfcb",
@@ -73,6 +77,8 @@
    "prefecture": "宮崎県",
    "city": "宮崎市",
    "venue_point": "木崎浜海岸",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2027-03-05",
    "event_end": "2027-03-07",
@@ -86,7 +92,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-01 21:11"
+   "updated_at": "2026-12-03 21:01"
   },
   {
    "id": "D8-acbc563e",
@@ -97,6 +103,8 @@
    "prefecture": "千葉県",
    "city": "長生郡一宮町",
    "venue_point": "一之宮海水浴場",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2027-04-28",
    "event_end": "2027-05-02",
@@ -110,7 +118,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-01 21:11"
+   "updated_at": "2026-12-03 21:01"
   },
   {
    "id": "D8-032cb2f7",
@@ -121,6 +129,8 @@
    "prefecture": "千葉県",
    "city": "長生郡一宮町",
    "venue_point": "一之宮海水浴場",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2027-04-28",
    "event_end": "2027-05-02",
@@ -134,7 +144,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-01 21:11"
+   "updated_at": "2026-12-03 21:01"
   },
   {
    "id": "D8-eca5a0ceb6",
@@ -145,6 +155,8 @@
    "prefecture": "千葉県",
    "city": "一宮町",
    "venue_point": "釣ヶ崎海岸",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2027-05-02",
    "event_end": "2027-05-04",
@@ -169,6 +181,8 @@
    "prefecture": "高知県",
    "city": "東洋町",
    "venue_point": "生見サーフィンビーチ",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2027-06-03",
    "event_end": "2027-06-06",
@@ -193,6 +207,8 @@
    "prefecture": "静岡県",
    "city": "下田市",
    "venue_point": "白浜海岸",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2027-07-08",
    "event_end": "2027-07-10",
@@ -217,6 +233,8 @@
    "prefecture": "三重県",
    "city": "志摩市",
    "venue_point": "国府白浜",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": "2027-09-23",
    "event_end": "2027-09-30",
@@ -241,6 +259,8 @@
    "prefecture": null,
    "city": null,
    "venue_point": null,
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -265,6 +285,8 @@
    "prefecture": null,
    "city": "全国各地",
    "venue_point": null,
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -289,6 +311,8 @@
    "prefecture": null,
    "city": null,
    "venue_point": null,
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -302,7 +326,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: （調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-01 21:11"
+   "updated_at": "2026-12-03 21:01"
   },
   {
    "id": "D8-81d883f5",
@@ -313,6 +337,8 @@
    "prefecture": "千葉県",
    "city": "一宮町",
    "venue_point": "一宮海岸",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -326,7 +352,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: 27年4月下旬〜5月上旬（調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-01 21:11"
+   "updated_at": "2026-12-03 21:01"
   },
   {
    "id": "D8-acbed5fa",
@@ -337,6 +363,8 @@
    "prefecture": null,
    "city": null,
    "venue_point": null,
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -350,7 +378,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: 調整中）; 会場は調整中",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-01 21:11"
+   "updated_at": "2026-12-03 21:01"
   },
   {
    "id": "D8-d36a2dc8",
@@ -361,6 +389,8 @@
    "prefecture": null,
    "city": null,
    "venue_point": null,
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -374,7 +404,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: （調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-01 21:11"
+   "updated_at": "2026-12-03 21:01"
   },
   {
    "id": "D8-6c201f39e7",
@@ -385,6 +415,8 @@
    "prefecture": "静岡県",
    "city": "浜松市",
    "venue_point": "凧場ポイント",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -409,6 +441,8 @@
    "prefecture": "千葉県",
    "city": "山武市",
    "venue_point": "本須賀海岸",
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -433,6 +467,8 @@
    "prefecture": null,
    "city": null,
    "venue_point": null,
+   "venue_note": null,
+   "status": "scheduled",
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
