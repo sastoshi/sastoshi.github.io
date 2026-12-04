@@ -4,7 +4,7 @@
   "operator": "SOVIDA",
   "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。status は scheduled / cancelled / postponed。venue_point は会場名のみで、注記は venue_note に分離している。entry_url は大会ごとのURLが判明している場合のみ入る（汎用のトップページは空）。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-05T07:32:38+09:00",
+  "generated_at": "2026-12-05T07:34:59+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
   "count": 234
  },
@@ -6377,37 +6377,6 @@
    "updated_at": "2026-11-27"
   },
   {
-   "id": "D8-bb855f1e5d",
-   "title": "INVERTED presents ENJOY SURF & BODYBOARD FESTA SHIRAKO supported by HONDA CARS 千葉中 ※予備日開催となりました",
-   "source_type": "NSA",
-   "category": "その他主催",
-   "organizer": "一般社団法人 アジアボディボーディング連盟 (ENJOY BODYBOARD FESTA 実行委員会)",
-   "prefecture": "千葉県",
-   "city": "長生郡白子町",
-   "venue_point": "中里ポイント",
-   "venue_note": null,
-   "status": "scheduled",
-   "namilog_point_id": null,
-   "event_start": "2026-12-12",
-   "event_end": null,
-   "entry_start": "2026-12-04 00:00",
-   "entry_end": "2027-01-17 23:59",
-   "entry_periods": [
-    {
-     "start": "2026-12-04 00:00",
-     "end": "2027-01-17 23:59"
-    }
-   ],
-   "entry_fee": "10,000円",
-   "classes": "SM(64名); SW(48名); LM(32名); LW(32名); BM(32名); BW(32名)",
-   "entry_method": "エントリープラス",
-   "entry_url": "https://entryplus.jp/event.html?ID=RJZeK1",
-   "confirmed": true,
-   "date_note": null,
-   "source_url": "https://www.nsa-surf.org/match/enjoy-bodyboard-festa-shirako-2026/",
-   "updated_at": "2026-12-04 20:59"
-  },
-  {
    "id": "D8-b5ece679",
    "title": "さわかみ 木崎浜プロ（S.ONE ロングボード 第3戦）",
    "source_type": "JPSA",
@@ -6458,6 +6427,37 @@
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
    "updated_at": "2026-12-04 21:13"
+  },
+  {
+   "id": "D8-bb855f1e5d",
+   "title": "INVERTED presents ENJOY SURF & BODYBOARD FESTA SHIRAKO supported by HONDA CARS 千葉中 ※予備日開催となりました",
+   "source_type": "NSA",
+   "category": "その他主催",
+   "organizer": "一般社団法人 アジアボディボーディング連盟 (ENJOY BODYBOARD FESTA 実行委員会)",
+   "prefecture": "千葉県",
+   "city": "長生郡白子町",
+   "venue_point": "中里ポイント",
+   "venue_note": null,
+   "status": "scheduled",
+   "namilog_point_id": null,
+   "event_start": "2027-03-27",
+   "event_end": "2027-03-28",
+   "entry_start": "2026-12-04 00:00",
+   "entry_end": "2027-01-17 23:59",
+   "entry_periods": [
+    {
+     "start": "2026-12-04 00:00",
+     "end": "2027-01-17 23:59"
+    }
+   ],
+   "entry_fee": "10,000円",
+   "classes": "SM(64名); SW(48名); LM(32名); LW(32名); BM(32名); BW(32名)",
+   "entry_method": "エントリープラス",
+   "entry_url": "https://entryplus.jp/event.html?ID=RJZeK1",
+   "confirmed": true,
+   "date_note": null,
+   "source_url": "https://www.nsa-surf.org/match/enjoy-bodyboard-festa-shirako-2026/",
+   "updated_at": "2026-12-04 20:59"
   },
   {
    "id": "D8-acbc563e",
