@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sastoshi.github.io/sitemap.xml
