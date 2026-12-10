@@ -2,46 +2,16 @@
  "meta": {
   "name": "サーフィンコンテストカレンダー 大会データフィード",
   "operator": "SOVIDA",
-  "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。status は scheduled / cancelled / postponed。venue_point は会場名のみで、注記は venue_note に分離している。entry_url は大会ごとのURLが判明している場合のみ入る（汎用のトップページは空）。",
+  "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。status は scheduled / cancelled / postponed。venue_point は会場名のみで、注記は venue_note に分離している。entry_url は大会ごとのURLが判明している場合のみ入る（汎用のトップページは空）。entry_availability はクラス別の定員状況で、full=全クラス定員オーバー／partially_full=一部満員／few_left=残りわずか。受付期間内のみ入り、不明は null。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-04T07:42:08+09:00",
+  "generated_at": "2026-12-11T08:28:57+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
-  "count": 18,
-  "filter": "開催終了日（なければ開催日）が 2026-12-04 以降の大会のみ",
+  "namilog_attribution": "ポイント情報の出典: NAMI LOG サーフポイント辞典（namilog_point_id に対応する各ポイントページへリンクすること）",
+  "count": 20,
+  "filter": "開催終了日（なければ開催日）が 2026-12-11 以降の大会のみ",
   "full_feed_url": "https://sastoshi.github.io/api/competitions.json"
  },
  "competitions": [
-  {
-   "id": "D8-bb855f1e5d",
-   "title": "INVERTED presents ENJOY SURF & BODYBOARD FESTA SHIRAKO supported by HONDA CARS 千葉中",
-   "source_type": "NSA",
-   "category": "その他主催",
-   "organizer": "一般社団法人 アジアボディボーディング連盟 (ENJOY BODYBOARD FESTA 実行委員会)",
-   "prefecture": "千葉県",
-   "city": "長生郡白子町",
-   "venue_point": "中里ポイント",
-   "venue_note": null,
-   "status": "scheduled",
-   "namilog_point_id": null,
-   "event_start": "2026-12-12",
-   "event_end": null,
-   "entry_start": "2026-11-21 00:00",
-   "entry_end": "2026-11-29 23:59",
-   "entry_periods": [
-    {
-     "start": "2026-11-21 00:00",
-     "end": "2026-11-29 23:59"
-    }
-   ],
-   "entry_fee": "10,000円",
-   "classes": "SM(64名); SW(48名); LM(32名); LW(32名); BM(32名); BW(32名)",
-   "entry_method": "エントリープラス",
-   "entry_url": "https://entryplus.jp/event.html?ID=RJZeK1",
-   "confirmed": true,
-   "date_note": null,
-   "source_url": "https://www.nsa-surf.org/match/enjoy-bodyboard-festa-shirako-2026/",
-   "updated_at": "2026-11-27 07:49"
-  },
   {
    "id": "D8-b5ece679",
    "title": "さわかみ 木崎浜プロ（S.ONE ロングボード 第3戦）",
@@ -53,6 +23,7 @@
    "venue_point": "木崎浜海岸",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": "2027-03-05",
    "event_end": "2027-03-07",
@@ -66,7 +37,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-03 21:01"
+   "updated_at": "2026-12-10 21:10"
   },
   {
    "id": "D8-22b5cfcb",
@@ -79,6 +50,7 @@
    "venue_point": "木崎浜海岸",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": "2027-03-05",
    "event_end": "2027-03-07",
@@ -92,7 +64,66 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-03 21:01"
+   "updated_at": "2026-12-10 21:10"
+  },
+  {
+   "id": "D8-55bdcf4419",
+   "title": "第38回全日本医科歯科学生サーフィン選手権大会",
+   "source_type": "independent",
+   "category": null,
+   "organizer": null,
+   "prefecture": "宮崎県",
+   "city": "日向市",
+   "venue_point": "金ヶ浜海岸",
+   "venue_note": null,
+   "status": "postponed",
+   "entry_availability": null,
+   "namilog_point_id": null,
+   "event_start": "2027-03-21",
+   "event_end": "2027-03-21",
+   "entry_start": "2027-01-12",
+   "entry_end": "2027-02-21",
+   "entry_periods": [],
+   "entry_fee": null,
+   "classes": "ショートボード・ボディボード",
+   "entry_method": "大会ホームページから申込",
+   "entry_url": null,
+   "confirmed": true,
+   "date_note": null,
+   "source_url": "https://www.instagram.com/p/Dgg6g5Lhqi0/",
+   "updated_at": "2026-12-10"
+  },
+  {
+   "id": "D8-bb855f1e5d",
+   "title": "INVERTED presents ENJOY SURF & BODYBOARD FESTA SHIRAKO supported by HONDA CARS 千葉中 ※予備日開催となりました",
+   "source_type": "NSA",
+   "category": "その他主催",
+   "organizer": "一般社団法人 アジアボディボーディング連盟 (ENJOY BODYBOARD FESTA 実行委員会)",
+   "prefecture": "千葉県",
+   "city": "長生郡白子町",
+   "venue_point": "中里ポイント",
+   "venue_note": null,
+   "status": "scheduled",
+   "entry_availability": null,
+   "namilog_point_id": null,
+   "event_start": "2027-03-27",
+   "event_end": "2027-03-28",
+   "entry_start": "2026-12-04 00:00",
+   "entry_end": "2027-01-17 23:59",
+   "entry_periods": [
+    {
+     "start": "2026-12-04 00:00",
+     "end": "2027-01-17 23:59"
+    }
+   ],
+   "entry_fee": "10,000円",
+   "classes": "SM(64名); SW(48名); LM(32名); LW(32名); BM(32名); BW(32名)",
+   "entry_method": "エントリープラス",
+   "entry_url": "https://entryplus.jp/event.html?ID=RJZeK1",
+   "confirmed": true,
+   "date_note": null,
+   "source_url": "https://www.nsa-surf.org/match/enjoy-bodyboard-festa-shirako-2026/",
+   "updated_at": "2026-12-04 23:23"
   },
   {
    "id": "D8-acbc563e",
@@ -105,6 +136,7 @@
    "venue_point": "一之宮海水浴場",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": "2027-04-28",
    "event_end": "2027-05-02",
@@ -118,7 +150,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-03 21:01"
+   "updated_at": "2026-12-10 21:10"
   },
   {
    "id": "D8-032cb2f7",
@@ -131,6 +163,7 @@
    "venue_point": "一之宮海水浴場",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": "2027-04-28",
    "event_end": "2027-05-02",
@@ -144,7 +177,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-03 21:01"
+   "updated_at": "2026-12-10 21:10"
   },
   {
    "id": "D8-eca5a0ceb6",
@@ -157,6 +190,7 @@
    "venue_point": "釣ヶ崎海岸",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": "2027-05-02",
    "event_end": "2027-05-04",
@@ -183,6 +217,7 @@
    "venue_point": "生見サーフィンビーチ",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": "2027-06-03",
    "event_end": "2027-06-06",
@@ -209,6 +244,7 @@
    "venue_point": "白浜海岸",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": "2027-07-08",
    "event_end": "2027-07-10",
@@ -235,6 +271,7 @@
    "venue_point": "国府白浜",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": "2027-09-23",
    "event_end": "2027-09-30",
@@ -261,6 +298,7 @@
    "venue_point": null,
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -277,6 +315,33 @@
    "updated_at": "2026-11-27 08:30"
   },
   {
+   "id": "D8-c2f06ff6f5",
+   "title": "HIGHSURF FAMILY CUP",
+   "source_type": "independent",
+   "category": null,
+   "organizer": null,
+   "prefecture": "宮崎県",
+   "city": null,
+   "venue_point": null,
+   "venue_note": null,
+   "status": "scheduled",
+   "entry_availability": null,
+   "namilog_point_id": null,
+   "event_start": null,
+   "event_end": null,
+   "entry_start": null,
+   "entry_end": null,
+   "entry_periods": [],
+   "entry_fee": null,
+   "classes": null,
+   "entry_method": null,
+   "entry_url": null,
+   "confirmed": true,
+   "date_note": null,
+   "source_url": "https://www.instagram.com/reel/DgXkqioRNOv/",
+   "updated_at": "2026-12-05"
+  },
+  {
    "id": "D8-bd4c73887a",
    "title": "JPBAツアー",
    "source_type": "independent",
@@ -287,6 +352,7 @@
    "venue_point": null,
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -313,6 +379,7 @@
    "venue_point": null,
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -326,7 +393,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: （調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-03 21:01"
+   "updated_at": "2026-12-10 21:10"
   },
   {
    "id": "D8-81d883f5",
@@ -339,6 +406,7 @@
    "venue_point": "一宮海岸",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -352,7 +420,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: 27年4月下旬〜5月上旬（調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-03 21:01"
+   "updated_at": "2026-12-10 21:10"
   },
   {
    "id": "D8-acbed5fa",
@@ -365,6 +433,7 @@
    "venue_point": null,
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -378,7 +447,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: 調整中）; 会場は調整中",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-03 21:01"
+   "updated_at": "2026-12-10 21:10"
   },
   {
    "id": "D8-d36a2dc8",
@@ -391,6 +460,7 @@
    "venue_point": null,
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -404,7 +474,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: （調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-03 21:01"
+   "updated_at": "2026-12-10 21:10"
   },
   {
    "id": "D8-6c201f39e7",
@@ -417,6 +487,7 @@
    "venue_point": "凧場ポイント",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -443,6 +514,7 @@
    "venue_point": "本須賀海岸",
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
@@ -469,6 +541,7 @@
    "venue_point": null,
    "venue_note": null,
    "status": "scheduled",
+   "entry_availability": null,
    "namilog_point_id": null,
    "event_start": null,
    "event_end": null,
