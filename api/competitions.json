@@ -4,7 +4,7 @@
   "operator": "SOVIDA",
   "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。status は scheduled / cancelled / postponed。venue_point は会場名のみで、注記は venue_note に分離している。entry_url は大会ごとのURLが判明している場合のみ入る（汎用のトップページは空）。entry_availability はクラス別の定員状況で、full=全クラス定員オーバー／partially_full=一部満員／few_left=残りわずか。受付期間内のみ入り、不明は null。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-11T08:28:57+09:00",
+  "generated_at": "2026-12-11T08:29:28+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
   "namilog_attribution": "ポイント情報の出典: NAMI LOG サーフポイント辞典（namilog_point_id に対応する各ポイントページへリンクすること）",
   "count": 235
