@@ -1,60 +1,122 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>大会の掲載申込（無料）｜サーフィンコンテストカレンダー</title>
-<meta name="description" content="サーフィンコンテストカレンダーへの大会掲載は無料です。主催者・運営の方は、フォームから大会情報をお送りください。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--sea:#0a7f99;--deep:#05506b;--sand:#fffaf2;--ink:#13313d;--mute:#5b7480;--line:#e6dccb;--coral:#ff6b4a}
-*{box-sizing:border-box}
-body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.8 system-ui,-apple-system,"Hiragino Sans",sans-serif}
-header{background:linear-gradient(160deg,var(--sea),var(--deep));color:#fff;padding:48px 20px 40px}
-.in{max-width:720px;margin:0 auto}
-.tag{display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:2px 12px;font-size:14px}
-h1{font-size:clamp(26px,5vw,38px);line-height:1.3;margin:12px 0 8px}
-.free{display:inline-block;background:var(--coral);color:#fff;font-weight:800;border-radius:8px;padding:4px 12px;font-size:20px;margin-top:6px}
-main{padding:32px 20px 48px}
-h2{font-size:20px;margin:28px 0 8px;color:var(--deep)}
-ul{padding-left:1.2em;margin:8px 0}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:12px 0}
-.btn{display:block;text-align:center;background:var(--coral);color:#fff;text-decoration:none;font-weight:800;font-size:18px;border-radius:999px;padding:16px;margin:24px 0 8px}
+/* VOICE: 海の仲間に声をかけるような、ゆるくて明るい調子
+   IDEA: 大会の朝の海。波の上に浮かぶ「おすすめカード」
+   PICTURE: 夜明けの空→海のグラデーションに、重なる波のシルエット
+   COLOUR and TYPE: 朝焼けのオレンジ、ターコイズの海、砂浜の白。Zen Maru Gothic
+   LAYOUT: 波のヒーロー → 3つの約束 → フォームと見え方を並べる */
+:root{--sky1:#ffb77a;--sky2:#ff8a65;--sea:#0aa5b5;--deep:#05506b;--sand:#fffaf2;--ink:#13313d;--mute:#5b7480;--line:#f0e2cc;--coral:#ff6b4a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.7 "Zen Maru Gothic",system-ui,sans-serif;overflow-x:clip}
+.hero{position:relative;background:linear-gradient(180deg,#ffd9a8 0%,var(--sky1) 30%,var(--sky2) 52%,#4fc3cf 53%,var(--sea) 70%,var(--deep) 100%);color:#fff;padding:clamp(36px,7vw,80px) max(5vw,18px) 150px;overflow:hidden}
+.sun{position:absolute;right:12%;top:26%;width:clamp(90px,14vw,160px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff6d6,#ffd27a 60%,transparent 62%);opacity:.95}
+.hero .in{position:relative;max-width:1100px;margin:0 auto}
+.tag{display:inline-block;background:rgba(255,255,255,.25);border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700}
+.hero h1{font-size:clamp(30px,5.5vw,52px);line-height:1.2;margin:14px 0 10px;font-weight:900;text-shadow:0 2px 14px rgba(120,40,0,.25);text-wrap:balance}
+.hero p{font-size:clamp(16px,2vw,19px);margin:0;max-width:34em;text-shadow:0 1px 8px rgba(0,60,80,.35)}
+.waves{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:140px;display:block}
+.waves path{animation:sway 9s ease-in-out infinite alternate}
+.waves path:nth-child(2){animation-duration:7s}
+@keyframes sway{to{transform:translateX(-40px)}}
+@media(prefers-reduced-motion:reduce){.waves path{animation:none}}
+main{max-width:1100px;margin:-40px auto 0;padding:0 max(4vw,16px) 60px;position:relative}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 30px;padding:0;list-style:none}
+.steps li{background:#fff;border-radius:20px;padding:18px;box-shadow:0 8px 24px rgba(5,80,107,.10);font-size:15px}
+.steps b{display:block;font-size:17px;color:var(--deep);margin-bottom:2px}
+.steps .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sea);color:#fff;font-weight:900;margin-bottom:6px}
+@media(max-width:640px){.steps{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.box{background:#fff;border-radius:24px;padding:clamp(20px,3.4vw,34px);box-shadow:0 10px 30px rgba(5,80,107,.08)}
+h2{font-size:clamp(22px,3vw,28px);margin:0 0 4px;color:var(--deep)}
+h3{font-size:17px;margin:26px 0 4px;color:var(--deep)}
+.note{color:var(--mute);font-size:15px;margin:0 0 10px}
+label{display:block;font-weight:700;font-size:15px;margin:18px 0 6px}
+label small{font-weight:500;color:var(--mute)}
+.req{display:inline-block;font-size:12px;color:#fff;background:var(--coral);border-radius:999px;padding:0 8px;margin-left:4px;white-space:nowrap;vertical-align:2px}
+input,select,textarea{width:100%;font:16px "Zen Maru Gothic",sans-serif;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--sand);color:var(--ink);min-height:48px;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sea);background:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+textarea{min-height:100px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:520px){.row2{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:700;font-size:14px;border:2px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px;background:var(--sand)}
+.chips label:has(input:checked){background:var(--sea);border-color:var(--sea);color:#fff}
+.chips input{position:absolute;opacity:0;width:1px;min-height:0}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:14px;background:var(--sand);border-radius:14px;padding:12px 14px;margin-top:10px}
+.chk input{width:22px;min-height:22px;margin-top:3px;flex:none;accent-color:var(--sea)}
+.fee{background:linear-gradient(135deg,#e6fbfb,#fff3e6);border-radius:18px;padding:16px 18px;margin-top:26px}
+.fee b{color:var(--deep);font-size:17px}
+.fee ul{margin:6px 0 0;padding-left:1.2em;font-size:15px}
+button{font:900 17px "Zen Maru Gothic",sans-serif;border:0;border-radius:999px;padding:15px 30px;min-height:52px;cursor:pointer;background:linear-gradient(90deg,var(--sky2),var(--coral));color:#fff;box-shadow:0 8px 20px rgba(255,107,74,.35);width:100%}
+button:disabled{opacity:.6}
+button.ghost{background:#fff;color:var(--deep);border:2px solid var(--sea);box-shadow:none;width:auto}
+.count{float:right;font-weight:500;color:var(--mute);font-size:13px}
+.err{color:#c23a1d;font-weight:700;font-size:15px;margin:12px 0 0}
+.spot{position:sticky;top:16px}
+.spot .lab{font-weight:900;color:var(--deep);margin:0 0 2px}
+.shop{border-radius:20px;padding:18px;background:#fff;box-shadow:0 10px 28px rgba(5,80,107,.12);border-top:6px solid var(--sea)}
+.shop .cat{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--sea);border-radius:999px;padding:2px 10px}
+.shop h4{margin:8px 0 0;font-size:19px}
+.shop .dist{color:var(--mute);font-size:14px}
+.shop .perk{background:#fff1ec;border-radius:12px;padding:8px 12px;margin:10px 0 0;font-size:14px;font-weight:700;color:#b2401f}
+.shop .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.shop .links a{color:var(--sea);font-weight:700;font-size:14px}
+.pr{font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.done{text-align:center;padding:40px 20px}
+.done .big{font-size:52px;line-height:1}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
+footer a{color:var(--sea)}
+.venues{display:grid;gap:8px;margin-top:10px;max-height:340px;overflow:auto;padding:2px}
+.venues label{margin:0;display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15px;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--sand);cursor:pointer}
+.venues label:has(input:checked){border-color:var(--sea);background:#e6fbfb}
+.venues input{width:20px;min-height:20px;margin-top:4px;flex:none;accent-color:var(--sea)}
+.venues small{display:block;color:var(--mute);font-size:13px}
+.shop .at{font-size:13px;color:var(--deep);margin-top:4px}
+[hidden]{display:none!important}
+.cta{display:block;text-align:center;text-decoration:none;font:900 18px "Zen Maru Gothic",sans-serif;border-radius:999px;padding:16px 30px;background:linear-gradient(90deg,var(--sky2),var(--coral));color:#fff;box-shadow:0 8px 20px rgba(255,107,74,.35);margin:22px 0 8px}
+.items{margin:8px 0 0;padding-left:1.2em}
 .note{color:var(--mute);font-size:14px}
-footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mute);font-size:14px}
-footer a{color:var(--deep)}
-</style></head>
-<body>
-<header><div class="in">
-  <span class="tag">大会主催者・運営の方へ</span>
-  <h1>あなたの大会を、カレンダーに載せませんか</h1>
-  <p>サーフィンコンテストカレンダーは、全国の大会情報をまとめて、選手や家族に届けています。</p>
-  <div class="free">掲載は無料です</div>
-</div></header>
-<main><div class="in">
-  <div class="card">
-    <strong>掲載料はいただきません。</strong>大会情報をもれなく集めて、選手が探しやすくすることを大切にしています。
-  </div>
-
-  <h2>お送りいただく内容</h2>
-  <ul>
-    <li>大会名</li>
-    <li>開催日（決まっていなければ、例年の開催時期）</li>
-    <li>開催地</li>
-    <li>主催者・団体名</li>
-    <li>連絡先（お名前・メールアドレス）</li>
-    <li>エントリー方法・申込先</li>
-  </ul>
-  <p class="note">エントリー期間・参加費・参加資格・公式サイトなども、わかる範囲で書いていただけると助かります。</p>
-
-  <h2>掲載までの流れ</h2>
-  <ul>
-    <li>下のボタンからフォームを開き、ご用件で「大会の掲載リクエスト」を選んで送信</li>
-    <li>運営が内容を確認</li>
-    <li>確認できた内容をカレンダーに掲載</li>
-  </ul>
-
-  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSds7t0AM0HiIB3GWu5OW4rfMKGHfyJUXQ7z35cuik7XWsHOmQ/viewform?usp=pp_url&amp;entry.1911532789=%E5%A4%A7%E4%BC%9A%E3%81%AE%E6%8E%B2%E8%BC%89%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88" target="_blank" rel="noopener">掲載を申し込む（無料・Googleフォーム）</a>
-  <p class="note">Googleフォーム「サーフィンコンテストカレンダー お問い合わせ・掲載リクエスト」が開きます。内容によっては、掲載前にメールで確認させていただくことがあります。</p>
-</div></main>
-<footer>
-  <a href="https://sastoshi.github.io/">大会カレンダーを見る</a> ／ <a href="https://sastoshi.github.io/lp/">サービス紹介</a>
-  <div>運営者：SOVIDA</div>
-</footer>
+.box+.box{margin-top:18px}
+</style></head><body>
+<header class="hero">
+<div class="sun"></div>
+<div class="in">
+<span class="tag">大会主催者・運営の方へ</span>
+<h1>あなたの大会を、<br>カレンダーに載せよう。</h1>
+<p>選手や家族が大会を探すカレンダーに、大会情報を載せられます。<strong>掲載は無料です。</strong></p>
+</div>
+<svg class="waves" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#7fd8de" opacity=".55" d="M0 60 C 240 10 480 110 720 60 S 1200 10 1480 60 V140 H0Z"/>
+<path fill="#bff0ef" opacity=".7" d="M0 85 C 260 40 520 130 780 85 S 1240 40 1480 85 V140 H0Z"/>
+<path fill="#fffaf2" d="M0 110 C 300 80 560 140 860 108 S 1280 82 1480 110 V140 H0Z"/>
+</svg>
+</header>
+<main>
+<ol class="steps">
+<li><span class="n">1</span><b>フォームで送る</b>下のボタンからGoogleフォームを開いて送るだけ。</li>
+<li><span class="n">2</span><b>運営が確認</b>内容を確かめます。必要ならメールでお聞きします。</li>
+<li><span class="n">3</span><b>カレンダーに掲載</b>確認できた内容を載せます。</li>
+</ol>
+<section class="box">
+<h2>掲載は無料です</h2>
+<p>掲載料はいただきません。大会情報をもれなく集めて、選手が探しやすくすることを大切にしています。</p>
+<div class="fee"><b>お送りいただく内容</b>
+<ul class="items">
+<li>大会名</li><li>開催日（未定なら例年の開催時期）</li><li>開催地</li><li>主催者・団体名</li><li>連絡先（お名前・メールアドレス）</li><li>エントリー方法・申込先</li>
+</ul></div>
+<p class="note">エントリー期間・参加費・参加資格・公式サイトなども、わかる範囲で書いていただけると助かります。</p>
+<a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSds7t0AM0HiIB3GWu5OW4rfMKGHfyJUXQ7z35cuik7XWsHOmQ/viewform?usp=pp_url&amp;entry.1911532789=%E5%A4%A7%E4%BC%9A%E3%81%AE%E6%8E%B2%E8%BC%89%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88" target="_blank" rel="noopener">掲載を申し込む（無料）</a>
+<p class="note">Googleフォーム「サーフィンコンテストカレンダー お問い合わせ・掲載リクエスト」が開きます。ご用件は「大会の掲載リクエスト」を選んでください。</p>
+</section>
+<section class="box">
+<h2>大会の近くでお店をされている方へ</h2>
+<p>会場周辺ガイドへのお店の掲載は、<a href="https://sastoshi.github.io/omise/">こちらのページ</a>から申し込めます。</p>
+</section>
+</main>
+<footer><a href="https://sastoshi.github.io/">大会カレンダーを見る</a> ／ <a href="https://sastoshi.github.io/lp/">サービス紹介</a><div>運営者：SOVIDA</div></footer>
 </body></html>

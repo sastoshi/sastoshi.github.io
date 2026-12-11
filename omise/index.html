@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>会場周辺ガイドに載せませんか｜サーフィンコンテストカレンダー</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 海の仲間に声をかけるような、ゆるくて明るい調子
+   IDEA: 大会の朝の海。波の上に浮かぶ「おすすめカード」
+   PICTURE: 夜明けの空→海のグラデーションに、重なる波のシルエット
+   COLOUR and TYPE: 朝焼けのオレンジ、ターコイズの海、砂浜の白。Zen Maru Gothic
+   LAYOUT: 波のヒーロー → 3つの約束 → フォームと見え方を並べる */
+:root{--sky1:#ffb77a;--sky2:#ff8a65;--sea:#0aa5b5;--deep:#05506b;--sand:#fffaf2;--ink:#13313d;--mute:#5b7480;--line:#f0e2cc;--coral:#ff6b4a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.7 "Zen Maru Gothic",system-ui,sans-serif;overflow-x:clip}
+.hero{position:relative;background:linear-gradient(180deg,#ffd9a8 0%,var(--sky1) 30%,var(--sky2) 52%,#4fc3cf 53%,var(--sea) 70%,var(--deep) 100%);color:#fff;padding:clamp(36px,7vw,80px) max(5vw,18px) 150px;overflow:hidden}
+.sun{position:absolute;right:12%;top:26%;width:clamp(90px,14vw,160px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff6d6,#ffd27a 60%,transparent 62%);opacity:.95}
+.hero .in{position:relative;max-width:1100px;margin:0 auto}
+.tag{display:inline-block;background:rgba(255,255,255,.25);border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700}
+.hero h1{font-size:clamp(30px,5.5vw,52px);line-height:1.2;margin:14px 0 10px;font-weight:900;text-shadow:0 2px 14px rgba(120,40,0,.25);text-wrap:balance}
+.hero p{font-size:clamp(16px,2vw,19px);margin:0;max-width:34em;text-shadow:0 1px 8px rgba(0,60,80,.35)}
+.waves{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:140px;display:block}
+.waves path{animation:sway 9s ease-in-out infinite alternate}
+.waves path:nth-child(2){animation-duration:7s}
+@keyframes sway{to{transform:translateX(-40px)}}
+@media(prefers-reduced-motion:reduce){.waves path{animation:none}}
+main{max-width:1100px;margin:-40px auto 0;padding:0 max(4vw,16px) 60px;position:relative}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 30px;padding:0;list-style:none}
+.steps li{background:#fff;border-radius:20px;padding:18px;box-shadow:0 8px 24px rgba(5,80,107,.10);font-size:15px}
+.steps b{display:block;font-size:17px;color:var(--deep);margin-bottom:2px}
+.steps .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sea);color:#fff;font-weight:900;margin-bottom:6px}
+@media(max-width:640px){.steps{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.box{background:#fff;border-radius:24px;padding:clamp(20px,3.4vw,34px);box-shadow:0 10px 30px rgba(5,80,107,.08)}
+h2{font-size:clamp(22px,3vw,28px);margin:0 0 4px;color:var(--deep)}
+h3{font-size:17px;margin:26px 0 4px;color:var(--deep)}
+.note{color:var(--mute);font-size:15px;margin:0 0 10px}
+label{display:block;font-weight:700;font-size:15px;margin:18px 0 6px}
+label small{font-weight:500;color:var(--mute)}
+.req{display:inline-block;font-size:12px;color:#fff;background:var(--coral);border-radius:999px;padding:0 8px;margin-left:4px;white-space:nowrap;vertical-align:2px}
+input,select,textarea{width:100%;font:16px "Zen Maru Gothic",sans-serif;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--sand);color:var(--ink);min-height:48px;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sea);background:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+textarea{min-height:100px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:520px){.row2{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:700;font-size:14px;border:2px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px;background:var(--sand)}
+.chips label:has(input:checked){background:var(--sea);border-color:var(--sea);color:#fff}
+.chips input{position:absolute;opacity:0;width:1px;min-height:0}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:14px;background:var(--sand);border-radius:14px;padding:12px 14px;margin-top:10px}
+.chk input{width:22px;min-height:22px;margin-top:3px;flex:none;accent-color:var(--sea)}
+.fee{background:linear-gradient(135deg,#e6fbfb,#fff3e6);border-radius:18px;padding:16px 18px;margin-top:26px}
+.fee b{color:var(--deep);font-size:17px}
+.fee ul{margin:6px 0 0;padding-left:1.2em;font-size:15px}
+button{font:900 17px "Zen Maru Gothic",sans-serif;border:0;border-radius:999px;padding:15px 30px;min-height:52px;cursor:pointer;background:linear-gradient(90deg,var(--sky2),var(--coral));color:#fff;box-shadow:0 8px 20px rgba(255,107,74,.35);width:100%}
+button:disabled{opacity:.6}
+button.ghost{background:#fff;color:var(--deep);border:2px solid var(--sea);box-shadow:none;width:auto}
+.count{float:right;font-weight:500;color:var(--mute);font-size:13px}
+.err{color:#c23a1d;font-weight:700;font-size:15px;margin:12px 0 0}
+.spot{position:sticky;top:16px}
+.spot .lab{font-weight:900;color:var(--deep);margin:0 0 2px}
+.shop{border-radius:20px;padding:18px;background:#fff;box-shadow:0 10px 28px rgba(5,80,107,.12);border-top:6px solid var(--sea)}
+.shop .cat{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--sea);border-radius:999px;padding:2px 10px}
+.shop h4{margin:8px 0 0;font-size:19px}
+.shop .dist{color:var(--mute);font-size:14px}
+.shop .perk{background:#fff1ec;border-radius:12px;padding:8px 12px;margin:10px 0 0;font-size:14px;font-weight:700;color:#b2401f}
+.shop .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.shop .links a{color:var(--sea);font-weight:700;font-size:14px}
+.pr{font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.done{text-align:center;padding:40px 20px}
+.done .big{font-size:52px;line-height:1}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
+footer a{color:var(--sea)}
+.venues{display:grid;gap:8px;margin-top:10px;max-height:340px;overflow:auto;padding:2px}
+.venues label{margin:0;display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15px;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--sand);cursor:pointer}
+.venues label:has(input:checked){border-color:var(--sea);background:#e6fbfb}
+.venues input{width:20px;min-height:20px;margin-top:4px;flex:none;accent-color:var(--sea)}
+.venues small{display:block;color:var(--mute);font-size:13px}
+.shop .at{font-size:13px;color:var(--deep);margin-top:4px}
+[hidden]{display:none!important}
+</style></head><body>
+<header class="hero">
+<div class="sun"></div>
+<div class="in">
+<span class="tag">サーフィンコンテストカレンダー</span>
+<h1>大会の日、<br>うちのお店に寄ってって。</h1>
+<p>選手や家族、応援のみんなが見ている大会ページに、会場の近くのお店として載せられます。載せるのは無料です。</p>
+</div>
+<svg class="waves" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#7fd8de" opacity=".55" d="M0 60 C 240 10 480 110 720 60 S 1200 10 1480 60 V140 H0Z"/>
+<path fill="#bff0ef" opacity=".7" d="M0 85 C 260 40 520 130 780 85 S 1240 40 1480 85 V140 H0Z"/>
+<path fill="#fffaf2" d="M0 110 C 300 80 560 140 860 108 S 1280 82 1480 110 V140 H0Z"/>
+</svg>
+</header>
+
+<main>
+<ol class="steps">
+<li><span class="n">1</span><b>3分で申し込み</b>下のフォームを書いて送るだけ。</li>
+<li><span class="n">2</span><b>運営がチェック</b>内容を見て、3営業日くらいで掲載します。</li>
+<li><span class="n">3</span><b>大会ページに登場</b>その会場の大会ページに、ずっと載ります。</li>
+</ol>
+
+<div class="grid">
+<form class="box" id="f" novalidate>
+<h2>お店のこと、教えてください</h2>
+<p class="note">書いたそばから、右（スマホは下）にどう見えるかが出ます。</p>
+
+<label for="pref">どの会場の近くですか？<span class="req">必須</span> <small>大会カレンダーに載っている会場から選べます</small></label>
+<select id="pref"></select>
+<div class="venues" id="venues"><p class="note">先に都道府県を選んでね。</p></div>
+<input id="area" type="hidden">
+<label for="other" style="font-weight:500;font-size:14px">リストにない会場の近く <small>あれば会場名を書いてください</small></label>
+<input id="other" maxlength="60" placeholder="例：〇〇海岸">
+<p class="note" id="src" style="font-size:13px;margin-top:6px"></p>
+
+<label>お店の種類<span class="req">必須</span></label>
+<div class="chips" id="cats"></div>
+
+<label for="name">お店の名前<span class="req">必須</span></label>
+<input id="name" required maxlength="40" placeholder="例：海辺の宿 なみおと">
+
+<div class="row2">
+<div><label for="dist">会場からの距離<span class="req">必須</span></label>
+<select id="dist" required><option value="">選んでね</option><option>徒歩5分以内</option><option>徒歩10分以内</option><option>車5分以内</option><option>車10分以内</option><option>車20分以内</option></select></div>
+<div><label for="hours">営業時間 <small>朝早いと喜ばれます</small></label>
+<input id="hours" maxlength="40" placeholder="例：6:00〜20:00"></div>
+</div>
+
+<label for="addr">住所<span class="req">必須</span></label>
+<input id="addr" required maxlength="80" placeholder="例：千葉県長生郡白子町中里">
+
+<label for="desc">お店のおすすめポイント<span class="req">必須</span><span class="count" id="dc">0/120</span></label>
+<textarea id="desc" required maxlength="120" placeholder="例：会場まで歩いて3分。ボード置き場と温水シャワーあります。前日の早めのチェックインもどうぞ。"></textarea>
+
+<label for="perk">大会に来た人へのサービス <small>あると上のほうに出ます</small></label>
+<input id="perk" maxlength="50" placeholder="例：ゼッケンを見せたらドリンク1杯サービス">
+
+<label for="url">お店のサイトかInstagram<span class="req">必須</span></label>
+<input id="url" type="url" required placeholder="https://">
+
+<label for="book">予約ページ <small>あれば</small></label>
+<input id="book" type="url" placeholder="https://">
+
+<h3>連絡先（ページには出ません）</h3>
+<div class="row2">
+<div><label for="pic">お名前<span class="req">必須</span></label><input id="pic" required maxlength="30"></div>
+<div><label for="mail">メールアドレス<span class="req">必須</span></label><input id="mail" type="email" required></div>
+</div>
+
+<div class="fee">
+<b>料金のこと</b>
+<ul>
+<li>載せるのは<b>無料</b>です。</li>
+<li>大会カレンダーを見て来てくれたお客さまの分だけ、お支払い金額（税込）の<b>10%</b>をいただきます。</li>
+<li>半月ごとに締めて、半月後にお支払いいただきます（1〜15日分は月末まで、16日〜末日分は翌月15日まで）。1円未満は切り捨て、振込手数料はお店の負担です。</li>
+</ul>
+</div>
+<label class="chk"><input type="checkbox" id="agree"><span>上の料金と、掲載の決まりに同意します（運営が内容を確認してから載せます。事実と違う内容は載せません。運営の判断で直したり、載せるのをやめたりすることがあります）<span class="req">必須</span></span></label>
+<label class="chk"><input type="checkbox" id="owner"><span>このお店をやっている本人か、任されている人です<span class="req">必須</span></span></label>
+
+<input name="website" id="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<p class="err" id="err" hidden></p>
+<p style="margin:24px 0 0"><button type="submit">この内容で申し込む</button></p>
+</form>
+
+<aside class="spot">
+<p class="lab">大会ページでは、こんなふうに出ます</p>
+<p class="note">選手や家族がスマホで見る画面です。</p>
+<div id="live"></div>
+</aside>
+</div>
+
+<div class="box done" id="thanks" hidden>
+<div class="big">🌊</div>
+<h2>ありがとうございます！</h2>
+<p class="note">内容を確認して、載せたらメールでお知らせします（3営業日くらい）。</p>
+<button class="ghost" id="again">もう1店舗申し込む</button>
+</div>
+</main>
+<footer><a href="https://sastoshi.github.io/">大会カレンダーを見る</a> ／ <a href="https://sastoshi.github.io/keisai/">大会の掲載申込（無料）</a><div>運営者：SOVIDA</div></footer>
+<script>
+{
+const ENDPOINT=""; // ← Apps Script を公開したURL（https://script.google.com/macros/s/…/exec）を貼る
+const CATS=["宿泊","飲食","サーフショップ・レンタル","駐車場・シャワー","観光・遊び","その他"];
+const FALLBACK=[{"t":"第61回全日本サーフィン選手権大会(2027)","v":"三重県 志摩市（国府白浜）","p":"三重県","s":"2027-09-23"},{"t":"第23回マスターズオープンサーフィン選手権大会(2027)","v":"静岡県 下田市（白浜海岸）","p":"静岡県","s":"2027-07-08"},{"t":"第44回全日本級別サーフィン選手権大会(2027)","v":"高知県 東洋町（生見サーフィンビーチ）","p":"高知県","s":"2027-06-03"},{"t":"第35回ジュニアオープンサーフィン選手権大会(2027)","v":"千葉県 一宮町（釣ヶ崎海岸）","p":"千葉県","s":"2027-05-02"},{"t":"INVERTED presents ENJOY SURF & BODYBOARD FESTA SHIRAKO supported by HO","v":"千葉県 長生郡白子町（中里ポイント）","p":"千葉県","s":"2027-03-27"},{"t":"第13回高知県知事杯サーフィン大会","v":"高知県 幡多郡黒潮町（浮鞭ビーチ）","p":"高知県","s":"2026-11-01"},{"t":"2026 第1回 NSA 全日本SUP&パドルボード選手権大会 SUPサーフィン(日本代表選考会)","v":"福島県 南相馬市（北泉海岸(予定)）","p":"福島県","s":"2025-10-15"},{"t":"第20回アジア競技大会(2026/愛知・名古屋)サーフィン競技","v":"愛知県 田原市（太平洋ロングビーチ(大石海岸)）","p":"愛知県","s":"2026-09-25"},{"t":"第1回 NSA 全日本SUP&パドルボード選手権大会(日本代表選考会)」(ディスタンス・テクニカル・スプリント・ジュニア)","v":"静岡県 白浜大浜(静岡県下田市白浜)（外浦海岸 (静岡県下田市柿崎)(荒天時) 東伊豆町(ディスタンスレース)）","p":"静岡県","s":"2026-09-05"},{"t":"第2回 Kugenuma LB Challenge 2026 Presented by K’s company 不動産","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2026-10-03"},{"t":"Challenge CUP IZU","v":"静岡県 下田市（多々戸海岸 ※コンディション不良により白浜海岸から変更となりました(9/24)）","p":"静岡県","s":"2026-09-27"},{"t":"ヒュー日向カップ2026","v":"宮崎県 日向市（お倉ケ浜）","p":"宮崎県","s":"2026-09-05"},{"t":"宮崎市長杯MIYAZAKI CUP2026","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2026-08-29"},{"t":"第7回 Challenge cup 藤沢","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2026-07-25"},{"t":"第4回NSA全日本パラサーフィン選手権","v":"三重県 志摩市（国府の浜）","p":"三重県","s":"2026-06-20"},{"t":"2026油津港まつり波乗り選手権 『第19回 日南市長杯』","v":"宮崎県 日南市（風田浜海岸(通称:ショウジュエン) 予備地:大浦ポイント）","p":"宮崎県","s":"2026-07-25"},{"t":"志摩市長杯クリーンビーチカップ","v":"三重県 志摩市（国府の浜）","p":"三重県","s":"2026-07-11"},{"t":"第8回 豊橋市長杯サーフィン大会","v":"愛知県 豊橋市（老人ホームPから小島P）","p":"愛知県","s":"2026-07-26"},{"t":"2026 茅ケ崎市長杯","v":"神奈川県 茅ヶ崎（市 茅ヶ崎海岸パークまたは西浜海岸(地形、コンディションによって変更の場合あり)）","p":"神奈川県","s":"2026-08-15"},{"t":"North Chiba Cup 2026 Presented by Episodewatertools","v":"千葉県 旭市（井戸野 旧かんポイント）","p":"千葉県","s":"2026-07-04"},{"t":"MURASAKI CUP 2026","v":"千葉県 旭市（旧かんポイント）","p":"千葉県","s":"2026-09-05"},{"t":"第1回 SHONAN SURFING GAMES 2026","v":"神奈川県 藤沢市（鵠沼海岸スケートパーク前）","p":"神奈川県","s":"2026-09-18"},{"t":"しずなみマリンピック2026 ビーチクリーンカップ","v":"静岡県 牧之原市（しずなみ海岸）","p":"静岡県","s":"2026-06-27"},{"t":"四国の右下サーフィンゲームズ2026 for WORLD MASTERS GAMES 2027 KANSAI","v":"徳島県 海陽町（宍喰ポイント/高知県 東洋町 生見ポイント）","p":"徳島県","s":"2026-05-09"},{"t":"ロングボード選考大会2026 Presented by MAXIM CRAFT SUITS","v":"神奈川県 茅ヶ崎市（茅ヶ崎海岸 または 藤沢市 鵠沼海岸）","p":"神奈川県","s":"2026-03-27"},{"t":"第3回 PREGO チャレンジカップ","v":"神奈川県 足柄下郡湯河原町（吉浜海岸）","p":"神奈川県","s":"2026-06-14"},{"t":"やまや仙台新港マスターズ2026","v":"宮城県 仙台市（仙台新港ポイント）","p":"宮城県","s":"2026-07-19"},{"t":"第9回 白浜スプリングカップ","v":"静岡県 下田市（白浜海岸）","p":"静岡県","s":"2026-04-11"},{"t":"第38回 新春波乗り大会","v":"神奈川県 藤沢市（鵠沼海岸 スケパーポイント）","p":"神奈川県","s":"2026-04-04"},{"t":"第6回 Challenge cup 藤沢","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2026-03-20"},{"t":"K.I.SURFING GAMES Presented by OCEAN+EARTH","v":"千葉県 旭市（中谷里海岸 旧かんぽ）","p":"千葉県","s":"2026-03-07"},{"t":"SHONAN WEST CUP Presented by Ka Pilina Akua(旧: 慶友 Championship ※スポンサー変","v":"神奈川県 湯河原（吉浜海岸）","p":"神奈川県","s":"2026-09-26"},{"t":"第6回厚真町長杯 Meet up ATSUMA","v":"北海道 勇払郡厚真町（浜厚真海浜公園）","p":"北海道","s":"2026-07-31"},{"t":"第42回 藤沢市長杯","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2026-08-21"},{"t":"第60回全日本サーフィン選手権大会","v":"福島県 南相馬市（北泉海岸）","p":"福島県","s":"2026-10-08"},{"t":"第22回マスターズオープンサーフィン選手権大会","v":"静岡県 下田市（白浜海岸）","p":"静岡県","s":"2026-09-10"},{"t":"第34回ジュニアオープンサーフィン選手権大会(2026)","v":"高知県 東洋町（生見サーフィンビーチ）","p":"高知県","s":"2026-05-15"},{"t":"第43回全日本級別サーフィン選手権大会(2026)","v":"神奈川県 藤沢市（鵠沼海岸）","p":"神奈川県","s":"2026-04-29"},{"t":"NSA ボディボードサーキット 2025 IN KAMOGAWA","v":"千葉県 鴨川市（東条海岸 マルキポイント）","p":"千葉県","s":"2025-11-02"},{"t":"第12回高知県知事杯サーフィン大会","v":"高知県 幡多郡黒潮町（浮鞭ビーチ）","p":"高知県","s":"2025-11-02"},{"t":"第21回岩美町杯浦富海岸ビーチクリーンCUP【中止】","v":"鳥取県 岩美町（浦富海岸）","p":"鳥取県","s":"2025-10-26"},{"t":"第4回JSUPPC 「SUPサーフィン選手権大会(SUPサーフィン日本代表選考会)」","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2025-10-03"},{"t":"秋のサーフィン大運動会~東洋町杯~","v":"高知県 安芸郡東洋町（生見海岸）","p":"高知県","s":"2025-08-30"},{"t":"第1回 Kugenuma LB Challenge 2025 Presented by K’s company","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2025-10-04"},{"t":"第4回 JSUPPC (ディスタンス・テクニカル・スプリント・ジュニア)","v":"静岡県 白浜大浜（(静岡県下田市白浜) 外浦海岸 (静岡県下田市柿崎)(荒天時)）","p":"静岡県","s":"2025-07-12"},{"t":"North Chiba Cup 2025","v":"千葉県 旭市（旧かんポイント）","p":"千葉県","s":"2025-09-13"},{"t":"第3回全日本パラサーフィン選手権","v":"三重県 志摩市（国府の浜海岸）","p":"三重県","s":"2025-06-21"},{"t":"第41回 藤沢市長杯","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2025-08-22"},{"t":"第5回 Challenge cup 藤沢","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2025-07-26"},{"t":"しずなみマリンピック2025 ビーチクリーンカップ","v":"静岡県 牧之原市（しずなみ海岸）","p":"静岡県","s":"2025-09-20"},{"t":"第2回チャレンジカップ湘南西 Presented by PREGO","v":"神奈川県 足柄下郡湯河原町（吉浜海岸）","p":"神奈川県","s":"2025-09-14"},{"t":"MURASAKI CUP 2025","v":"千葉県 旭市（旧かんぽ）","p":"千葉県","s":"2025-08-30"},{"t":"第59回全日本サーフィン選手権大会(2025)","v":"静岡県 牧之原市（静波海岸）","p":"静岡県","s":"2025-10-10"},{"t":"第5回 厚真町長杯","v":"北海道 勇払郡厚真町（浜厚真海浜公園）","p":"北海道","s":"2025-08-02"},{"t":"やまや仙台新港マスターズ2025","v":"宮城県 仙台市（仙台新港ポイント）","p":"宮城県","s":"2025-07-20"},{"t":"インターフェース(株)プレゼンツ(株)龍匠 仙台新港CUP2025","v":"宮城県 仙台市（仙台新港ポイント）","p":"宮城県","s":"2025-07-06"},{"t":"慶友Championship 2nd","v":"神奈川県 湯河原（吉浜海岸）","p":"神奈川県","s":"2025-06-15"},{"t":"2025 油津港祭り波乗り選手権 『第18 回 日南市長杯』","v":"宮崎県 日南市（大浦ポイント 予備地:風田浜海岸(通称:ショウジュエン)）","p":"宮崎県","s":"2025-07-26"},{"t":"第8回 白浜スプリングカップ","v":"静岡県 下田市（白浜海岸）","p":"静岡県","s":"2025-04-12"},{"t":"第21回マスターズオープンサーフィン選手権大会(2025)","v":"静岡県 下田市（白浜海岸）","p":"静岡県","s":"2025-09-04"},{"t":"第42回全日本級別サーフィン選手権大会(2025)","v":"高知県 東洋町（生見サーフィンビーチ）","p":"高知県","s":"2025-05-15"},{"t":"第33回ジュニアオープンサーフィン選手権大会(2025)","v":"神奈川県 藤沢市（鵠沼海岸）","p":"神奈川県","s":"2025-04-24"},{"t":"第37回 新春波乗り大会 Presented by J O L I  C H A P E A U","v":"神奈川県 藤沢市（鵠沼海岸 銅像またはスケパーポイント）","p":"神奈川県","s":"2025-04-05"},{"t":"第4回 Challenge cup 藤沢","v":"神奈川県 藤沢市（辻堂正面又は鵠沼海岸スケートパーク前）","p":"神奈川県","s":"2025-03-23"},{"t":"木崎浜クリーンビーチカップ2025","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2025-03-08"},{"t":"NSA公認ボディボードサーキットグランドファイナル Supported by JPBA","v":"千葉県 鴨川市（東条海岸(マルキポイント)）","p":"千葉県","s":"2024-11-10"},{"t":"K.I.SURFING GAMES 2025","v":"千葉県 旭市（中谷里海岸 旧かんぽ）","p":"千葉県","s":"2025-03-15"},{"t":"宮崎市長杯MIYAZAKI CUP2025","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2025-05-24"},{"t":"四国の右下サーフィンゲームズ2025 for WORLD MASTERS GAMES 2027 KANSAI","v":"徳島県 海陽町（宍喰ポイント/高知県 東洋町 生見ポイント）","p":"徳島県","s":"2025-04-19"},{"t":"Presented by HOLLY WET SUITS 横乗りカップ2025","v":"茨城県 日立市（河原子北浜海岸）","p":"茨城県","s":"2025-06-06"},{"t":"INVERTED presents ENJOY BODYBOARD FESTA SHIRAKO 2024 supported by pata","v":"千葉県 長生郡白子町（中里ポイント）","p":"千葉県","s":"2024-11-16"},{"t":"North Chiba Cup 2024","v":"千葉県 旭市（旧かんポイント）","p":"千葉県","s":"2024-11-17"},{"t":"第20回岩美町杯浦富海岸ビーチクリーンCUP","v":"鳥取県 岩美町（浦富海岸）","p":"鳥取県","s":"2024-11-03"},{"t":"第11回高知県知事杯サーフィン大会","v":"高知県 幡多郡黒潮町（浮鞭海岸 ウキブチポイント）","p":"高知県","s":"2024-10-27"},{"t":"チャレンジカップ湘南西 Presented by PREGO","v":"神奈川県 足柄下郡湯河原町（吉浜海岸）","p":"神奈川県","s":"2024-11-16"},{"t":"志摩市制20周年記念事業 第2回全日本パラサーフィン選手権大会(2024)及びNSAクラシフィケーション","v":"三重県 志摩市（国府の浜海岸）","p":"三重県","s":"2024-08-30"},{"t":"第3回 JSUPPC 「SUP & Paddleboard 選手権大会(SUPサーフィン日本代表選考会)」","v":"福島県 南相馬市（北泉海岸）","p":"福島県","s":"2024-07-02"},{"t":"第3回 Challenge cup 藤沢","v":"神奈川県 藤沢市（鵠沼海岸 地下道前）","p":"神奈川県","s":"2024-07-27"},{"t":"第40回 藤沢市長杯","v":"神奈川県 藤沢市（地下道前）","p":"神奈川県","s":"2024-08-24"},{"t":"MURASAKI CUP 2024","v":"千葉県 旭市（旧かんぽポイント）","p":"千葉県","s":"2024-08-31"},{"t":"SEISHIN CUP","v":"神奈川県 足柄下郡湯河原町（吉浜海岸）","p":"神奈川県","s":"2024-09-08"},{"t":"しずなみマリンピック2024 ビーチクリーンカップ","v":"静岡県 牧之原市（しずなみ海岸）","p":"静岡県","s":"2024-09-14"},{"t":"第4回 厚真町長杯","v":"北海道 勇払郡厚真町（浜厚真海浜公園）","p":"北海道","s":"2024-07-28"},{"t":"鴨川 City Cup 2024","v":"千葉県 鴨川市（マルキポイント/東条海岸）","p":"千葉県","s":"2024-09-01"},{"t":"静岡スバル 第3回 JSUPPC (ディスタンス・テクニカル・スプリント・ジュニア)","v":"静岡県 下田市白浜)（外浦海岸 (静岡県下田市柿崎)(荒天時)）","p":"静岡県","s":"2024-05-25"},{"t":"慶友Championship 1st (旧:One Dream CUP)","v":"神奈川県 足柄下郡湯河原町（吉浜海岸or 大磯海岸 中郡大磯町 大磯北浜海岸or平塚海岸 ※4/9変更 中郡大磯町 大磯北浜海岸or 湯河原吉浜海岸 ※5/14変更※6/21修正）","p":"神奈川県","s":"2024-06-23"},{"t":"Presented by HOLLY WET SUITS 横乗りカップ","v":"茨城県 日立市（河原子北浜ポイント）","p":"茨城県","s":"2024-06-07"},{"t":"宮崎市長杯 MIYAZAKI CUP 2024","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2024-05-25"},{"t":"2024年 油津港祭り 波乗り選手権  第 17 回『日南市長杯 』","v":"宮崎県 日南市（大浦ポイント 予備地:風田浜海岸(通称:ショウジュエン)）","p":"宮崎県","s":"2024-07-27"},{"t":"第7回 白浜スプリングカップ","v":"静岡県 下田市（白浜海岸）","p":"静岡県","s":"2024-06-15"},{"t":"四国の右下サーフィンゲームズ2024 for WORLD MASTERS GAMES 2027 KANSAI","v":"徳島県 海陽町（宍喰ポイント もしくは 高知県 東洋町 生見ポイント）","p":"徳島県","s":"2024-06-01"},{"t":"第7回 豊橋市長杯サーフィン大会","v":"愛知県 豊橋市（小島・小松原海岸）","p":"愛知県","s":"2024-04-21"},{"t":"やまや仙台新港マスターズ2024","v":"宮城県 仙台市（仙台新港ポイント やまやシーサイドパーク）","p":"宮城県","s":"2024-07-21"},{"t":"K.I.SURFING GAMES 2024","v":"千葉県 旭市（旧かんぽポイント）","p":"千葉県","s":"2024-03-02"},{"t":"第58回全日本サーフィン選手権大会(2024) presented by Solaseed Air","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2024-09-23"},{"t":"第20回マスターズオープンサーフィン選手権大会(2024)","v":"神奈川県 藤沢市（鵠沼海岸 予定）","p":"神奈川県","s":"2024-10-11"},{"t":"第41回全日本級別サーフィン選手権大会(2024)","v":"福島県 南相馬市（北泉海岸 予定）","p":"福島県","s":"2024-07-03"},{"t":"第32回ジュニアオープンサーフィン選手権大会(2024)","v":"高知県 東洋町（生見サーフィンビーチ 予定）","p":"高知県","s":"2024-04-12"},{"t":"木崎浜クリーンビーチカップ2024","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2024-03-09"},{"t":"第36回 新春波乗り大会","v":"神奈川県 藤沢市（鵠沼海岸 銅像またはスケパーポイント）","p":"神奈川県","s":"2024-04-06"},{"t":"第2回 Challenge cup 藤沢","v":"神奈川県 藤沢市（鵠沼海岸スケートパーク前）","p":"神奈川県","s":"2024-03-23"},{"t":"第19回岩美町杯浦富海岸ビーチクリーンCUP","v":"鳥取県 岩美町（浦富海岸）","p":"鳥取県","s":"2023-11-05"},{"t":"第10回 高知県知事杯サーフィン大会","v":"高知県 幡多郡黒潮町（浮鞭(ウキブチ)ポイント）","p":"高知県","s":"2023-10-29"},{"t":"<中止>MURASAKI CUP in 旧かんぽポイント Vol.1","v":"千葉県（旭市旧かんぽポイント）","p":"千葉県","s":"2023-10-14"},{"t":"第2回 JSUPPC 「SUP & Paddleboard 選手権大会(SUPサーフィン日本代表選考会)」","v":"千葉県 白子町（剃金海岸）","p":"千葉県","s":"2023-09-03"},{"t":"第1回 Challenge Cup 藤沢","v":"神奈川県 藤沢市（鵠沼海岸スケートパーク前）","p":"神奈川県","s":"2023-09-18"},{"t":"厚真町長杯","v":"北海道 勇払郡厚真町（浜厚真海浜公園）","p":"北海道","s":"2023-08-06"},{"t":"第39回 藤沢市長杯","v":"神奈川県 藤沢市（スケパーポイントまたは辻堂海岸前 神奈川県 藤沢市 鵠沼スケートパーク前または、辻堂正面(6/26更新)）","p":"神奈川県","s":"2023-08-19"},{"t":"2023油津港祭り 波乗り選手権 『 第 16 回 日南市長 杯 』","v":"宮崎県 日南市（風田浜ポイント）","p":"宮崎県","s":"2023-07-29"},{"t":"マリーナカップ2023","v":"静岡県 下田市（白浜ポイント）","p":"静岡県","s":"2023-09-09"},{"t":"第6回 白浜スプリングカップ","v":"静岡県 下田市（白浜ポイント）","p":"静岡県","s":"2023-07-01"},{"t":"静岡スバル 第2回 JSUPPC  「SUP & Paddleboard 選手権大会(ディスタンス・テクニカル・スプリント・ジュニア)」","v":"静岡県 下田市柿崎)（白浜大浜 (静岡県下田市白浜) 稲取港 (静岡県賀茂郡東伊豆町) ※白浜大浜と稲取港はSUPが禁止されています。大会当日以外の入水はご遠慮ください。）","p":"静岡県","s":"2023-05-20"},{"t":"SEISHIN CUP 2023","v":"神奈川県 足柄下郡湯河原町（吉浜海岸）","p":"神奈川県","s":"2023-09-23"},{"t":"しずなみマリンピック2023 ビーチクリーンカップ","v":"静岡県 牧之原市（しずなみ海岸）","p":"静岡県","s":"2023-09-16"},{"t":"志摩市長杯クリーンビーチCUP","v":"三重県 志摩市（国府の浜）","p":"三重県","s":"2023-09-10"},{"t":"鴨川City Cup 2023","v":"千葉県 鴨川市（マルキポイント）","p":"千葉県","s":"2023-07-09"},{"t":"波乗りとまたんプレゼンツビーチクリーンカップ","v":"宮城県 気仙沼市（小泉海岸）","p":"宮城県","s":"2023-06-04"},{"t":"第6回 豊橋市長杯サーフィン大会","v":"愛知県 豊橋市（小島海岸）","p":"愛知県","s":"2023-04-23"},{"t":"第1回全日本パラサーフィン選手権大会(2023)","v":"千葉県 白子町（剃金海岸 予定）","p":"千葉県","s":"2023-09-03"},{"t":"第57回全日本サーフィン選手権大会(2023) presented by Solaseed Air","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2023-09-30"},{"t":"第19回マスターズオープンサーフィン選手権大会(2023)","v":"千葉県 白子町（剃金海岸）","p":"千葉県","s":"2023-09-01"},{"t":"第40回全日本級別サーフィン選手権大会(2023)","v":"福島県 いわき市（四倉海岸）","p":"福島県","s":"2023-06-21"},{"t":"第31回ジュニアオープンサーフィン選手権大会(2023)","v":"高知県 東洋町（生見サーフィンビーチ）","p":"高知県","s":"2023-04-15"},{"t":"Patagonia仙台新港マスターズ2023","v":"宮城県 仙台市（仙台新港ポイント）","p":"宮城県","s":"2023-07-23"},{"t":"四国の右下サーフィンゲームズ 2023 for WORLD MASTERS GAMES 2027 KANSAI","v":"徳島県 海陽町（宍喰ポイント もしくは 高知県 東洋町 生見ポイント）","p":"徳島県","s":"2023-05-20"},{"t":"インターフェース(株)プレゼンツ(株)龍匠 仙台新港CUP2023","v":"宮城県 仙台市（仙台新港ポイント）","p":"宮城県","s":"2023-07-02"},{"t":"OneDreamCup2nd","v":"神奈川県 足柄下郡湯河原町（吉浜海岸）","p":"神奈川県","s":"2023-06-04"},{"t":"第35回 新春波乗り大会","v":"神奈川県 藤沢市（鵠沼海岸 銅像またはスケパーポイント ※1日目について 辻堂第2駐車場前に変更となりました(3/31追記)）","p":"神奈川県","s":"2023-04-01"},{"t":"K.I.SURFING GAMES","v":"千葉県 旭市（旧かんぽポイント）","p":"千葉県","s":"2023-03-18"},{"t":"宮崎市長杯 MIYAZAKI CUP 2023","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2023-05-27"},{"t":"Presented by HOLLY WET SUITS 横乗りカップ","v":"茨城県 日立市（河原子北浜ポイント）","p":"茨城県","s":"2023-06-09"},{"t":"木崎浜クリーンビーチカップ2023","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2023-03-04"},{"t":"第9回高知県知事杯サーフィン大会","v":"高知県 四万十市（平野ビーチ 双海サーフビーチ(10/18変更)）","p":"高知県","s":"2022-10-23"},{"t":"白浜マリーナカップ2022","v":"静岡県 下田市（白浜ポイント）","p":"静岡県","s":"2022-09-24"},{"t":"厚真町長杯","v":"北海道 勇払郡厚真町（浜厚真海浜公園）","p":"北海道","s":"2022-07-24"},{"t":"第38回 藤沢市長杯","v":"神奈川県 藤沢市（スケートパーク前ポイント）","p":"神奈川県","s":"2022-09-10"},{"t":"宮崎市長杯 MIYAZAKI CUP 2022","v":"宮崎県 宮崎市（木崎浜ポイント）","p":"宮崎県","s":"2022-09-03"},{"t":"Patagonia 仙台新港マスターズ2022","v":"宮城県 仙台市（仙台新港ポイント）","p":"宮城県","s":"2022-07-24"},{"t":"K.I.SURFING GAMES","v":"千葉県 旭市（旧かんぽポイント）","p":"千葉県","s":"2022-06-25"},{"t":"SEISHIN Cup","v":"神奈川県 湘南西支部内ポイント（吉浜海岸）","p":"神奈川県","s":"2022-09-18"},{"t":"<中止>波乗りとまたんプレゼンツビーチクリーンカップ2022","v":"宮城県 気仙沼市（小泉ポイント）","p":"宮城県","s":"2022-05-15"},{"t":"第39回全日本級別サーフィン選手権大会(2022)","v":"福島県 南相馬市（北泉海岸）","p":"福島県","s":"2022-07-14"},{"t":"志摩市長杯クリーンビーチCUP","v":"三重県 志摩市（国府の浜ポイント）","p":"三重県","s":"2022-09-11"},{"t":"2022 油津港祭り波乗り選手権『第15回日南市長杯』","v":"宮崎県 日南市（風田浜ポイント）","p":"宮崎県","s":"2022-07-23"},{"t":"第5回 白浜スプリングカップ","v":"静岡県 下田市（白浜ポイント）","p":"静岡県","s":"2022-04-23"},{"t":"第18回マスターズオープンサーフィン選手権大会(2022)","v":"静岡県 下田市（白浜海岸）","p":"静岡県","s":"2022-09-30"},{"t":"【第12戦】第56回全日本サーフィン選手権大会(2022)","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2022-08-20"},{"t":"第30回ジュニアオープンサーフィン選手権大会(2022)","v":"千葉県 南房総市（千倉海岸 予定）","p":"千葉県","s":"2022-04-16"},{"t":"OneDreamCup1st","v":"神奈川県 湘南西支部内ポイント（大磯北浜海岸もしくは吉浜海岸 ※5/29 湯河原吉浜海岸に決定致しました）","p":"神奈川県","s":"2022-06-05"},{"t":"四国の右下サーフィンゲームズ2022 for WORLD GAMES KANSAI","v":"徳島県 海陽町（宍喰ポイント もしくは 高知県 東洋町 生見ポイント）","p":"徳島県","s":"2022-05-21"},{"t":"2022 東洋町杯","v":"高知県 東洋町（生見ポイント）","p":"高知県","s":"2022-07-30"},{"t":"【第1戦】第34回 新春波乗り大会","v":"神奈川県 藤沢市（鵠沼海岸 サーフビレッジ周辺(予定)）","p":"神奈川県","s":"2022-04-03"},{"t":"<中止>第20回 木崎浜クリーンビーチカップ2022","v":"宮崎県 宮崎市（木崎浜ポイント）","p":"宮崎県","s":"2022-03-05"},{"t":"第17回マスターズオープンサーフィン選手権大会(2021)","v":"高知県 東洋町（生見サーフィンビーチ）","p":"高知県","s":"2021-10-22"},{"t":"One Dream Cup 1st ―中止ー","v":"神奈川県 足柄下郡湯河原町（吉浜海岸ポイント）","p":"神奈川県","s":"2021-06-13"},{"t":"第55回全日本サーフィン選手権大会(2021)presented by マルハニチロ(8/21~8/28開催予定を延期)","v":"福島県 南相馬市（北泉海岸）","p":"福島県","s":"2021-10-09"},{"t":"【6/26から延期】K.I. SURFING GAMES","v":"千葉県 旭市（旧かんぽポイント）","p":"千葉県","s":"2021-06-26"},{"t":"第29回ジュニアオープンサーフィン選手権大会(2021)presented by マルハニチロ","v":"茨城県 日立市（河原子北浜海岸）","p":"茨城県","s":"2021-09-25"},{"t":"第37回 藤沢市長杯","v":"神奈川県 藤沢市（スケートパーク前）","p":"神奈川県","s":"2021-09-19"},{"t":"四国の右下 サーフィンゲームズ2021 for WORLD MASTERS GAMES 2021 KANSAI ー中止ー","v":"徳島県 海陽町・宍喰ポイント（高知県東洋町・生見ポイント）","p":"徳島県","s":"2021-05-29"},{"t":"2021 油津港祭り波乗り選手権『第15回日南市長杯』 ー中止ー","v":"宮崎県 日南市（風田浜 or 大浦ポイント ※当日日南エリアベストポイント(Beach~Leaf・Rock)）","p":"宮崎県","s":"2021-07-17"},{"t":"2021 東洋町杯 ー中止ー","v":"高知県 東洋町（生見サーフィンビーチ）","p":"高知県","s":"2021-07-10"},{"t":"【第7戦】第38回全日本級別サーフィン選手権大会(2021)ー終了ー","v":"福島県 いわき市（四倉海岸）","p":"福島県","s":"2021-07-09"},{"t":"第17回マスターズオープンサーフィン選手権大会(2020)-中止-","v":"静岡県 下田市（白浜海岸 (当初、高知県東洋町 生見サーフィンビーチを予定しておりましたが、感染症対策のため、調整変更になりました。)）","p":"静岡県","s":"2020-04-07"},{"t":"OARAI PRO-AMA OPEN（S.TWO ショートボード 開幕戦）","v":"茨城県 大洗町（磯場）","p":"茨城県","s":"2026-07-02"},{"t":"大洗トライアル（マスターズトライアル）","v":"茨城県 大洗町（磯場ポイント）","p":"茨城県","s":"2026-07-02"},{"t":"The 30th IBARAKI SURFING CLASSIC SAWAKAMI KAWARAGO PRO（S.ONE ショートボード 開","v":"茨城県 日立市（河原子）","p":"茨城県","s":"2026-07-08"},{"t":"The 30th IBARAKI SURFING CLASSIC SAWAKAMI KAWARAGO PRO（S.ONE ロングボード 開幕","v":"茨城県 日立市（河原子）","p":"茨城県","s":"2026-07-08"},{"t":"The 30th IBARAKI SURFING CLASSIC SAWAKAMI KAWARAGO PRO（MASTERS 開幕戦）","v":"茨城県 日立市（河原子）","p":"茨城県","s":"2026-07-08"},{"t":"HOKOTA PRO-AMA OPEN（S.TWO ロングボード 開幕戦）","v":"茨城県 鉾田市（とっぷさんて下）","p":"茨城県","s":"2026-07-25"},{"t":"HOKKAIDO HAMA-ATSUMA PRO-AMA OPEN（S.TWO ショートボード 第2戦）","v":"北海道 厚真町（浜厚真海岸）","p":"北海道","s":"2026-08-07"},{"t":"HOKKAIDO MASTERS（MASTERS 第2戦）","v":"北海道 厚真町（浜厚真海岸）","p":"北海道","s":"2026-08-07"},{"t":"北海道マスターズトライアル","v":"北海道 厚真町（浜厚真海岸）","p":"北海道","s":"2026-08-07"},{"t":"ALL JAPAN 茅ヶ崎ロングボードプロ（S.ONE ロングボード 第2戦）","v":"神奈川県 茅ヶ崎市（茅ヶ崎パーク(ヘッドランドビーチ)）","p":"神奈川県","s":"2026-09-04"},{"t":"ALL JAPAN 茅ヶ崎ロングボードプロ（S.TWO ロングボード 第2戦）","v":"神奈川県 茅ヶ崎市（茅ヶ崎パーク(ヘッドランドビーチ)）","p":"神奈川県","s":"2026-09-04"},{"t":"宝ビスケット×エヌ・ケイ・テクノ 鵠沼プロアマオープン（S.TWO ロングボード 第3戦）","v":"神奈川県 藤沢市（鵠沼海水浴場）","p":"神奈川県","s":"2026-09-12"},{"t":"ALL JAPAN さわかみ 仙台プロ（S.ONE ショートボード 第2戦）","v":"宮城県 仙台市（仙台新港）","p":"宮城県","s":"2026-10-21"},{"t":"ALL JAPAN さわかみ 仙台プロ（S.TWO ショートボード 第3戦）","v":"宮城県 仙台市（仙台新港）","p":"宮城県","s":"2026-10-21"},{"t":"井戸野浜プロアマオープン（S.TWO ショートボード 第4戦）","v":"千葉県 旭市（井戸野浜海水浴場）","p":"千葉県","s":"2026-11-03"},{"t":"井戸野浜プロアマオープン（S.TWO ロングボード 第4戦）","v":"千葉県 旭市（井戸野浜海水浴場）","p":"千葉県","s":"2026-11-03"},{"t":"TSURIGASAKI PRO　（釣ヶ崎プロ）（S.ONE ショートボード 第3戦）","v":"千葉県 長生郡一宮町（釣ヶ崎海岸(志田下ポイント)）","p":"千葉県","s":"2026-11-27"},{"t":"さわかみ 木崎浜プロ（S.ONE ロングボード 第3戦）","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2027-03-05"},{"t":"木崎浜プロアマオープン（S.TWO ロングボード 第5戦）","v":"宮崎県 宮崎市（木崎浜海岸）","p":"宮崎県","s":"2027-03-05"},{"t":"S.LEAGUE GRAND FINALS（S.ONE ショートボード 最終戦）","v":"千葉県 長生郡一宮町（一之宮海水浴場）","p":"千葉県","s":"2027-04-28"},{"t":"S.LEAGUE GRAND FINALS（S.ONE ロングボード 最終戦）","v":"千葉県 長生郡一宮町（一之宮海水浴場）","p":"千葉県","s":"2027-04-28"},{"t":"S.LEAGUE GRAND FINALS（MASTERS 最終戦）","v":"千葉県 一宮町（一宮海岸）","p":"千葉県","s":""},{"t":"ggsg presents FiLTeR SURF ROOM Open Surfing Contest","v":"静岡県 浜松市（凧場ポイント）","p":"静岡県","s":"2026-07-04"},{"t":"follow's presents Single Fin & Alternative Surf Contest TIMELESS SHRED","v":"愛知県 田原市（伊良湖）","p":"愛知県","s":"2026-11-01"},{"t":"TAITO BEACH CLUB CLASSIC","v":"千葉県 いすみ市（太東海岸）","p":"千葉県","s":"2026-05-30"},{"t":"Flower Classic","v":"神奈川県 藤沢市（鵠沼海岸）","p":"神奈川県","s":"2026-04-12"},{"t":"第39回 RADIX CUP COLD WATER CLASSIC","v":"千葉県 旭市（旧かんぽポイント（井戸野浜））","p":"千葉県","s":"2026-11-29"},{"t":"ZOO CUP","v":"千葉県 銚子市（堀川浜）","p":"千葉県","s":"2026-11-01"},{"t":"KAMOGAWA CITY CUP","v":"千葉県 鴨川市","p":"千葉県","s":"2026-04-12"},{"t":"宮崎SUP WAVEコンテスト（SUPA西日本SUPサーフィン選手権）","v":"宮崎県 宮崎市（木崎浜）","p":"宮崎県","s":"2026-05-24"},{"t":"SURF PROJECT CUP","v":"高知県 東洋町（生見海岸）","p":"高知県","s":"2026-11-15"},{"t":"THE ONE 〜LOG JAM JAPAN〜","v":"静岡県 浜松市（凧場ポイント）","p":"静岡県","s":""},{"t":"nativesurf Cup","v":"千葉県 山武市（本須賀海岸）","p":"千葉県","s":""},{"t":"第39回 Nan's Sea CUP 2026","v":"福井県 坂井市（みくにサンセットビーチ）","p":"福井県","s":"2026-11-22"},{"t":"2026年NSA東京1区カップ","v":"千葉県 御宿町（御宿中央海岸）","p":"千葉県","s":"2026-11-15"},{"t":"2026年NSA東京3区カップ","v":"千葉県 いすみ市（いすみ海岸）","p":"千葉県","s":"2026-11-08"},{"t":"winter cup","v":"高知県 東洋町（生見海岸）","p":"高知県","s":"2026-11-29"},{"t":"HIGHSURF FAMILY CUP","v":"宮崎県","p":"宮崎県","s":""},{"t":"第38回全日本医科歯科学生サーフィン選手権大会","v":"宮崎県 日向市（金ヶ浜海岸）","p":"宮崎県","s":"2027-03-21"}];
+const K="venueGuide.draft";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const safeUrl=u=>/^https?:\/\//.test(u||"")?u:"";
+let EV=FALLBACK;
+const todayStr=(()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")})();
+const PREF_ORDER="北海道青森県岩手県宮城県秋田県山形県福島県茨城県栃木県群馬県埼玉県千葉県東京都神奈川県新潟県富山県石川県福井県山梨県長野県岐阜県静岡県愛知県三重県滋賀県京都府大阪府兵庫県奈良県和歌山県鳥取県島根県岡山県広島県山口県徳島県香川県愛媛県高知県福岡県佐賀県長崎県熊本県大分県宮崎県鹿児島県沖縄県";
+const prefs=()=>[...new Set(EV.map(e=>e.p))].sort((a,b)=>PREF_ORDER.indexOf(a)-PREF_ORDER.indexOf(b));
+const drawPrefs=()=>{const cur=$("pref").value;$("pref").innerHTML='<option value="">都道府県を選んでね</option>'+prefs().map(p=>`<option${p===cur?" selected":""}>${esc(p)}</option>`).join("");drawVenues()};
+const picked=()=>[...document.querySelectorAll('#venues input:checked')].map(i=>i.value);
+const drawVenues=()=>{const p=$("pref").value,keep=new Set(picked().concat(($("area").value||"").split(" / ")));
+if(!p){$("venues").innerHTML='<p class="note">先に都道府県を選んでね。</p>';return}
+const m={};for(const e of EV.filter(e=>e.p===p)){(m[e.v]=m[e.v]||[]).push(e)}
+$("venues").innerHTML=Object.keys(m).sort().map(v=>{const L=m[v],up=L.filter(e=>e.s>=todayStr).sort((a,b)=>a.s<b.s?-1:1);
+const sub=up.length?`これからの大会 ${up.length}件・次は ${esc(up[0].s.slice(5).replace("-","/"))} ${esc(up[0].t.slice(0,28))}`:`過去の大会 ${L.length}件`;
+return `<label><input type="checkbox" value="${esc(v)}"${keep.has(v)?" checked":""}><span>${esc(v.replace(p,"").trim()||v)}<small>${sub}</small></span></label>`}).join("")};
+$("pref").addEventListener("change",()=>{drawVenues();live()});
+$("venues").addEventListener("change",live);
+$("src").textContent="会場リスト：大会カレンダーのデータ（"+EV.length+"大会）";
+drawPrefs();
+fetch("https://sastoshi.github.io/",{cache:"no-store"}).then(r=>r.text()).then(t=>{const i=t.indexOf("const DATA = ");if(i<0)return;
+const j=t.indexOf("};\n",i);const D=JSON.parse(t.slice(i+13,j+1));
+const L=(D.records||[]).filter(x=>/[都道府県]$/.test(x.pref||"")&&x.venue).map(x=>({t:String(x.title).slice(0,70),v:String(x.venue),p:String(x.pref),s:x.start||""}));
+if(L.length){EV=L;drawPrefs();$("src").textContent="会場リスト：大会カレンダーの最新データ（"+L.length+"大会）"}}).catch(()=>{});
+$("cats").innerHTML=CATS.map((c,i)=>`<label><input type="radio" name="cat" value="${esc(c)}"${i?"":" checked"}>${esc(c)}</label>`).join("");
+const card=s=>`<article class="shop"><span class="cat">${esc(s.cat)}</span>
+<h4>${esc(s.name||"お店の名前")}</h4>${s.area?`<div class="at">${esc(s.area.split(" / ").length>1?s.area.split(" / ")[0]+" ほか"+(s.area.split(" / ").length-1)+"会場":s.area)} の近く</div>`:""}<div class="dist">${esc(s.dist||"距離")}${s.hours?"・"+esc(s.hours):""}</div>
+<p style="margin:8px 0 0;font-size:15px">${esc(s.desc||"ここにお店の紹介が入ります。")}</p>
+${s.perk?`<div class="perk">大会参加者の特典：${esc(s.perk)}</div>`:""}
+<div class="links">${safeUrl(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">お店のページ</a>`:""}${safeUrl(s.book)?`<a href="${esc(s.book)}" target="_blank" rel="sponsored noopener">予約する</a><span class="pr">PR</span>`:""}</div></article>`;
+const F=["area","name","dist","hours","addr","desc","perk","url","book","pic","mail"];
+const form=()=>{const ar=picked();const o=$("other").value.trim();if(o)ar.push(($("pref").value?$("pref").value+" ":"")+o);$("area").value=ar.join(" / ");
+const v={cat:(document.querySelector('[name=cat]:checked')||{}).value};for(const k of F)v[k]=$(k).value.trim();return v};
+const live=()=>{const v=form();$("live").innerHTML=card(v);$("dc").textContent=v.desc.length+"/120";try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}};
+$("f").addEventListener("input",live);
+const btn=document.querySelector("#f button[type=submit]");
+$("f").addEventListener("submit",async e=>{e.preventDefault();const v=form();const miss=[];
+if(!v.area)miss.push("会場（1つ以上）");if(!v.name)miss.push("お店の名前");if(!v.dist)miss.push("距離");if(!v.addr)miss.push("住所");if(!v.desc)miss.push("紹介");
+if(!safeUrl(v.url))miss.push("公式サイト・Instagram（https://から）");if(v.book&&!safeUrl(v.book))miss.push("予約ページのURL");if(!v.pic)miss.push("お名前");if(!/^\S+@\S+\.\S+$/.test(v.mail))miss.push("メールアドレス");
+if(!$("agree").checked||!$("owner").checked)miss.push("2つの同意");
+const err=t=>{$("err").hidden=false;$("err").textContent=t};
+if(miss.length)return err("あと少し！ここを埋めてね："+miss.join("、"));
+if(!ENDPOINT)return err("いま受付の準備中です。もう少しお待ちください🙏".replace("🙏",""));
+$("err").hidden=true;btn.disabled=true;btn.textContent="送信中…";
+const body=new URLSearchParams({...v,agree:"yes",owner:"yes",website:$("website").value});
+try{await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body});
+try{localStorage.removeItem(K)}catch(e){}
+$("f").reset();$("area").value="";drawVenues();live();document.querySelector(".grid").hidden=true;$("thanks").hidden=false;scrollTo(0,0)}
+catch(x){err("うまく送れませんでした。電波のいいところで、もう一度お願いします。")}
+finally{btn.disabled=false;btn.textContent="この内容で申し込む"}});
+$("again").addEventListener("click",()=>{$("thanks").hidden=true;document.querySelector(".grid").hidden=false});
+try{const d=JSON.parse(localStorage.getItem(K)||"null");if(d){for(const k of F)if(d[k])$(k).value=d[k];const r=document.querySelector(`[name=cat][value="${CSS.escape(d.cat||"")}"]`);if(r)r.checked=true}}catch(e){}
+drawVenues();live();
+}
+</script>
+</body></html>
