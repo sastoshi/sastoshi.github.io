@@ -4,7 +4,7 @@
   "operator": "SOVIDA",
   "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。status は scheduled / cancelled / postponed。venue_point は会場名のみで、注記は venue_note に分離している。entry_url は大会ごとのURLが判明している場合のみ入る（汎用のトップページは空）。entry_availability はクラス別の定員状況で、full=全クラス定員オーバー／partially_full=一部満員／few_left=残りわずか。受付期間内のみ入り、不明は null。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-11T08:29:28+09:00",
+  "generated_at": "2026-12-12T06:12:36+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
   "namilog_attribution": "ポイント情報の出典: NAMI LOG サーフポイント辞典（namilog_point_id に対応する各ポイントページへリンクすること）",
   "count": 235
@@ -5096,7 +5096,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/two_short1_oarai/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-746a550e",
@@ -5123,7 +5123,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.jpsa.com/official_call/12922/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-96f47f1014",
@@ -5217,7 +5217,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/mas1_kawarago/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-6d9e98ab",
@@ -5244,7 +5244,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/one_short1_kawarago/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-4bab0116",
@@ -5271,7 +5271,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/one_long1_kawarago/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-570178b63b",
@@ -5398,7 +5398,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/two_long1_hokota/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-4d2b8e5584",
@@ -5537,7 +5537,7 @@
    "confirmed": false,
    "date_note": "エントリー開始日の曜日表記が実際と不一致（公式表記:水 実際:木）; エントリー終了日の曜日表記が実際と不一致（公式表記:火 実際:木）",
    "source_url": "https://sleague.jp/26-27/two_short2_atsuma/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-feca36bb",
@@ -5564,7 +5564,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/two_short_atsuma/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-147a0338",
@@ -5591,7 +5591,7 @@
    "confirmed": false,
    "date_note": "エントリー開始日の曜日表記が実際と不一致（公式表記:水 実際:木）; エントリー終了日の曜日表記が実際と不一致（公式表記:火 実際:木）",
    "source_url": "https://www.jpsa.com/official_call/13129/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-b3675fdce1",
@@ -5752,7 +5752,7 @@
    "confirmed": false,
    "date_note": "エントリー概要ポストでは開催終了日が2026-09-06と記載（スケジュールページと相違）",
    "source_url": "https://sleague.jp/26-27/s-one-longboard-2-all-japan-pro/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-db8a973b",
@@ -5779,7 +5779,7 @@
    "confirmed": false,
    "date_note": "エントリー概要ポストでは開催終了日が2026-09-06と記載（スケジュールページと相違）",
    "source_url": "https://sleague.jp/26-27/s-two-longboard-2-all-japan-pro/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-ed517af628",
@@ -5933,7 +5933,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/s-two-longboard-3/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-30cea4c42c",
@@ -6180,7 +6180,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/s-one-shortboard-2-all-japan-pro/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-4d744d12",
@@ -6207,7 +6207,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/s-two-shortboard-3-all-japan-pro/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-a96e7730d2",
@@ -6320,7 +6320,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/s-two-shortboard-4/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-bef8ad10",
@@ -6347,7 +6347,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/s-two-longboard-4/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-59ecf32206",
@@ -6536,7 +6536,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/26-27/s-one-shortboard-3/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-a427d2a6",
@@ -6617,7 +6617,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-22b5cfcb",
@@ -6644,7 +6644,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-55bdcf4419",
@@ -6730,7 +6730,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-032cb2f7",
@@ -6757,7 +6757,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-eca5a0ceb6",
@@ -6973,7 +6973,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: （調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-81d883f5",
@@ -7000,7 +7000,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: 27年4月下旬〜5月上旬（調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-acbed5fa",
@@ -7027,7 +7027,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: 調整中）; 会場は調整中",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-d36a2dc8",
@@ -7054,7 +7054,7 @@
    "confirmed": false,
    "date_note": "日程は調整中（公式スケジュール表記: （調整中））",
    "source_url": "https://sleague.jp/schedule/",
-   "updated_at": "2026-12-10 21:10"
+   "updated_at": "2026-12-11 21:12"
   },
   {
    "id": "D8-6c201f39e7",
