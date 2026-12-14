@@ -98,6 +98,21 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(251,245,234,.97);border-top:3px solid var(--ink);padding:10px 14px;z-index:9}
 .sticky .cta2{max-width:720px;margin:0 auto}.sticky .btn{padding:10px 6px;font-size:14px}
 @media(min-width:760px){.hero h1{font-size:46px}h2{font-size:32px}}
+/* 登録フォーム導線: 太陽色の発光と光の流れで目を止める */
+@keyframes ctaGlow{0%,100%{box-shadow:4px 4px 0 var(--ink),0 0 0 0 rgba(255,143,163,.55);transform:translateY(0)}50%{box-shadow:4px 6px 0 var(--ink),0 0 26px 6px rgba(255,182,39,.85);transform:translateY(-3px)}}
+@keyframes ctaSlide{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes ctaShine{0%{left:-70%}55%,100%{left:130%}}
+@keyframes ctaArrow{0%,100%{transform:translateY(-50%)}50%{transform:translateY(-30%)}}
+details.formbox{background:linear-gradient(180deg,#fff6df,#fff)}
+details.formbox summary{position:relative;overflow:hidden;background:linear-gradient(100deg,var(--sun),var(--pink) 55%,var(--sun));background-size:200% 100%;border:3px solid var(--ink);border-radius:16px;padding:16px 52px 16px 16px;color:var(--ink)!important;font-size:19px!important;text-align:center;animation:ctaGlow 2.2s ease-in-out infinite,ctaSlide 5s linear infinite}
+details.formbox summary span{color:#3d2b12!important}
+details.formbox summary:before{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-18deg);animation:ctaShine 3.2s ease-in-out infinite;pointer-events:none}
+details.formbox summary:after{content:"▼";right:14px;top:50%;width:30px;height:30px;display:grid;place-items:center;background:#fff;border:2.5px solid var(--ink);border-radius:50%;color:var(--ink);font-size:13px;animation:ctaArrow 1.4s ease-in-out infinite}
+details.formbox[open] summary{animation:none;box-shadow:4px 4px 0 var(--ink)}
+details.formbox[open] summary:after{content:"▲";animation:none;transform:translateY(-50%)}
+a.btn.sun{position:relative;overflow:hidden;animation:ctaGlow 2.6s ease-in-out infinite}
+a.btn.sun:after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-18deg);animation:ctaShine 3.6s ease-in-out infinite;pointer-events:none}
+@media(prefers-reduced-motion:reduce){details.formbox summary,details.formbox summary:before,details.formbox summary:after,a.btn.sun,a.btn.sun:after{animation:none}}
 </style></head><body>
 
 <!-- 共通のキャラクター・手描き風フィルター -->
