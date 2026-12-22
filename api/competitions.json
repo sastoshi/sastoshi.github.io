@@ -4,10 +4,10 @@
   "operator": "SOVIDA",
   "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。status は scheduled / cancelled / postponed。venue_point は会場名のみで、注記は venue_note に分離している。entry_url は大会ごとのURLが判明している場合のみ入る（汎用のトップページは空）。entry_availability はクラス別の定員状況で、full=全クラス定員オーバー／partially_full=一部満員／few_left=残りわずか。受付期間内のみ入り、不明は null。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-22T07:34:10+09:00",
+  "generated_at": "2026-12-23T08:13:20+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
   "namilog_attribution": "ポイント情報の出典: NAMI LOG サーフポイント辞典（namilog_point_id に対応する各ポイントページへリンクすること）",
-  "count": 240
+  "count": 241
  },
  "competitions": [
   {
@@ -6726,6 +6726,33 @@
    "date_note": null,
    "source_url": "https://sleague.jp/schedule/",
    "updated_at": "2026-12-21 21:12"
+  },
+  {
+   "id": "D8-fa1eefdb10",
+   "title": "全日本学生SUP選手権シリーズ 冬大会",
+   "source_type": "independent",
+   "category": "地域・独立系",
+   "organizer": null,
+   "prefecture": "東京都",
+   "city": "江東区",
+   "venue_point": "海の森水上競技場",
+   "venue_note": null,
+   "status": "scheduled",
+   "entry_availability": null,
+   "namilog_point_id": null,
+   "event_start": "2027-03-07",
+   "event_end": "2027-03-07",
+   "entry_start": null,
+   "entry_end": null,
+   "entry_periods": [],
+   "entry_fee": null,
+   "classes": "SUP（学生SUPレース）",
+   "entry_method": null,
+   "entry_url": null,
+   "confirmed": true,
+   "date_note": null,
+   "source_url": "https://www.instagram.com/p/DhPrlm_QC7o/",
+   "updated_at": "2026-12-23"
   },
   {
    "id": "D8-bd4c73887a",
