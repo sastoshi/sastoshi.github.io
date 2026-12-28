@@ -4,7 +4,7 @@
   "operator": "SOVIDA",
   "description": "日本のサーフィン大会の開催日・会場ポイント・エントリー期間をまとめたデータ。会場ポイント名（venue_point）で他サービスのポイント情報と紐づけできる。confirmed=false の大会は日程が未確定の可能性がある。id は名称・日付が変更されても変わらない。status は scheduled / cancelled / postponed。venue_point は会場名のみで、注記は venue_note に分離している。entry_url は大会ごとのURLが判明している場合のみ入る（汎用のトップページは空）。entry_availability はクラス別の定員状況で、full=全クラス定員オーバー／partially_full=一部満員／few_left=残りわずか。受付期間内のみ入り、不明は null。",
   "calendar_url": "https://sastoshi.github.io/",
-  "generated_at": "2026-12-28T06:23:18+09:00",
+  "generated_at": "2026-12-29T08:09:02+09:00",
   "update_cycle": "毎朝更新（JST 6時台）",
   "namilog_attribution": "ポイント情報の出典: NAMI LOG サーフポイント辞典（namilog_point_id に対応する各ポイントページへリンクすること）",
   "count": 244
@@ -6293,7 +6293,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/13rd_kochikenchijihai_surf/",
-   "updated_at": "2026-11-27 07:49"
+   "updated_at": "2026-12-29 06:00"
   },
   {
    "id": "D8-6b7b2f11",
@@ -6784,7 +6784,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/k-i-surfing-games-2027/",
-   "updated_at": "2026-12-24 05:58"
+   "updated_at": "2026-12-29 06:00"
   },
   {
    "id": "D8-d36a2dc8",
@@ -6897,7 +6897,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/enjoy-bodyboard-festa-shirako-2026/",
-   "updated_at": "2026-12-04 23:23"
+   "updated_at": "2026-12-29 06:00"
   },
   {
    "id": "D8-c69564d9be",
@@ -6956,7 +6956,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/kuroshio-cup_1st/",
-   "updated_at": "2026-12-24 05:58"
+   "updated_at": "2026-12-29 06:00"
   },
   {
    "id": "D8-acbc563e",
@@ -7037,7 +7037,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/35th_jropen2027/",
-   "updated_at": "2026-12-24 20:59"
+   "updated_at": "2026-12-29 06:00"
   },
   {
    "id": "D8-b324fc02b5",
@@ -7064,7 +7064,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/44th_alljapanranking2027/",
-   "updated_at": "2026-12-02 20:58"
+   "updated_at": "2026-12-29 06:00"
   },
   {
    "id": "D8-d157dba931",
@@ -7096,7 +7096,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/north-chiba-cup-2027/",
-   "updated_at": "2026-12-24 05:58"
+   "updated_at": "2026-12-29 05:59"
   },
   {
    "id": "D8-2de8262218",
@@ -7123,7 +7123,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/23rd_mastersopen_2027/",
-   "updated_at": "2026-12-02 20:58"
+   "updated_at": "2026-12-29 06:00"
   },
   {
    "id": "D8-ac6622927d",
@@ -7150,7 +7150,7 @@
    "confirmed": true,
    "date_note": null,
    "source_url": "https://www.nsa-surf.org/match/61th_alljapan_2027/",
-   "updated_at": "2026-12-24 20:59"
+   "updated_at": "2026-12-29 06:00"
   },
   {
    "id": "D8-d063811510",
