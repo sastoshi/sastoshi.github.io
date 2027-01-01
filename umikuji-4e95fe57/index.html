@@ -37,6 +37,7 @@ button#stage{cursor:pointer}
 <p class="note">引けるのは1日1回。遊びの占いです。<br>海に入るかどうかは、<span style="display:inline-block">現地の状況と指示で決めてください。</span></p><p class="note"><a href="#" data-link="calendar">サーフィン大会の予定はこちら</a></p></main>
 <script>
 const LINKS={calendar:"https://sastoshi.github.io/"};
+const COUNT_URL="https://script.google.com/macros/s/AKfycbwaKri4jQCOB8tIcosle7GxnPApXQliuZgw46j3oPeOLZcxMX2uk4H_nMQKOb3Pd5lx/exec";
 const K='#14181a',OR='#ff5a1f',YE='#ffc21a',TE='#005b6b',SK='#4fc3e0',CR='#fff7e6',WH='#ffffff',GR='#1f9e8f',RD='#e0262b',PK='#ff8fa3';
 const st=(w=10)=>`stroke="${K}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
 const eye=(x,y,rx,ry,dx=0,c=K)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${WH}" ${st(8)}/><ellipse cx="${x+dx}" cy="${y+2}" rx="${rx*.55}" ry="${ry*.66}" fill="${c}"/><circle cx="${x+dx-rx*.18}" cy="${y-ry*.28}" r="${rx*.24}" fill="${WH}"/>`;
@@ -225,7 +226,7 @@ function draw(state){const pool=WORDS.filter(w=>w.s===0||w.s===season());let can
 function show(w,lead){current=w;$("front").innerHTML=cardSVG(w);$("stage").className="open"+(w.r==0||w.r==6?" kira":"");$("stage").disabled=true;$("stage").setAttribute("aria-label","引いたカード");$("lead").innerHTML=lead;$("after").hidden=false;$("msg").textContent="";$("shot").innerHTML="";$("live").textContent=NAMES[w.r]+"。"+RK[w.r][0]+"。"+w.title+"。"+w.word+w.joke+"今日のひとこと。"+w.hito}
 const DONE="今日はもう引いています<br>次の一枚は、また明日";
 function open_(){const st=load(),w=st.day===today()&&WORDS.find(x=>x.id===st.id);if(w)show(w,DONE)}
-$("stage").onclick=()=>{if(busy||current)return;busy=true;$("stage").className="shake";setTimeout(()=>{busy=false;const st=load();if(st.day===today()){open_();return}const w=draw(st);store({hist:st.hist.filter(i=>i!==w.id).concat(w.id),day:today(),id:w.id});show(w,canStore?`${NAMES[w.r]}<br>「${RK[w.r][0]}」が出た！`:"この画面では記録を残せません<br>閉じると引き直しになります")},900)};
+$("stage").onclick=()=>{if(busy||current)return;busy=true;$("stage").className="shake";setTimeout(()=>{busy=false;const st=load();if(st.day===today()){open_();return}const w=draw(st);store({hist:st.hist.filter(i=>i!==w.id).concat(w.id),day:today(),id:w.id});try{fetch(COUNT_URL+"?d="+today(),{mode:"no-cors",keepalive:true}).catch(()=>{})}catch(e){}show(w,canStore?`${NAMES[w.r]}<br>「${RK[w.r][0]}」が出た！`:"この画面では記録を残せません<br>閉じると引き直しになります")},900)};
 const shareText=w=>`うみくじ【${NAMES[w.r]}】${RK[w.r][0]}\n${w.title}：${w.word}${w.joke?"\n"+w.joke:""}\n今日のひとこと：${w.hito}`;
 $("share").onclick=async()=>{const text=shareText(current);try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);$("msg").textContent="結果の文をコピーしました。"}}catch(e){if(e.name!=="AbortError")$("msg").textContent="共有できませんでした。「画像にする」を使ってください。"}};
 $("save").onclick=()=>{const w=current,img=new Image();img.onload=()=>setTimeout(()=>{const c=document.createElement("canvas");c.width=1080;c.height=1512;c.getContext("2d").drawImage(img,0,0,1080,1512);const out=new Image();out.src=c.toDataURL("image/png");out.alt=shareText(w);$("shot").replaceChildren(out);$("msg").textContent="下の画像を長押しすると保存できます。";out.scrollIntoView({behavior:"smooth",block:"center"})},150);img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(cardSVG(w,FONT))};
